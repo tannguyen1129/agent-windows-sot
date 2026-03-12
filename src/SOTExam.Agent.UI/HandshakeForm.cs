@@ -1,26 +1,23 @@
+using System.Windows.Forms.Integration;
+
 namespace SOTExam.Agent.UI;
 
 internal sealed class HandshakeForm : Form
 {
-    private readonly HandshakeFormViewModel _viewModel;
-    private readonly TextBox _joinIntentToken;
-    private readonly TextBox _deviceId;
-    private readonly TextBox _backendBaseUrl;
+    private readonly HandshakeView _view;
 
-    public string JoinIntentToken => _joinIntentToken.Text.Trim();
-    public string DeviceId => _deviceId.Text.Trim();
-    public string BackendBaseUrl => _backendBaseUrl.Text.Trim();
+    public string JoinIntentToken => _view.JoinIntentToken;
+    public string DeviceId => _view.DeviceId;
+    public string BackendBaseUrl => _view.BackendBaseUrl;
 
     public HandshakeForm()
     {
-        _viewModel = HandshakeFormViewModelFactory.Create();
-        _joinIntentToken = UiScaffold.CreateInput(_viewModel.JoinTokenField);
-        _deviceId = UiScaffold.CreateInput(_viewModel.DeviceField);
-        _backendBaseUrl = UiScaffold.CreateInput(_viewModel.BackendField);
+        var viewModel = HandshakeFormViewModelFactory.Create();
+        _view = new HandshakeView(viewModel);
 
-        Text = _viewModel.WindowTitle;
-        FormBorderStyle = FormBorderStyle.FixedSingle;
+        Text = viewModel.WindowTitle;
         StartPosition = FormStartPosition.CenterParent;
+        FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = false;
         MinimizeBox = false;
         ShowInTaskbar = false;
@@ -29,104 +26,57 @@ internal sealed class HandshakeForm : Form
         BackColor = Theme.Colors.AppBackground;
         Font = Theme.Typography.Body();
         Icon = UiComponents.LoadFormIcon();
+        KeyPreview = true;
 
-        Controls.Add(BuildRoot());
-    }
-
-    private Control BuildRoot()
-    {
-        var root = UiScaffold.CreateRoot(
-            HandshakeLayout.RootPadding,
-            Theme.Sizes.TopBarHeight,
-            HandshakeLayout.HeroHeight,
-            0,
-            Theme.Sizes.FooterHeight);
-
-        root.Controls.Add(BuildTopBar(), 0, 0);
-        root.Controls.Add(BuildHero(), 0, 1);
-        root.Controls.Add(BuildFormCard(), 0, 2);
-        root.Controls.Add(BuildActions(), 0, 3);
-        return root;
-    }
-
-    private Control BuildTopBar()
-    {
-        return UiScaffold.BuildTopBar(
-            _viewModel.TopBarTitle,
-            _viewModel.TopBarSubtitle,
-            _viewModel.TopBarPillText);
-    }
-
-    private Control BuildHero()
-    {
-        var sideContent = new Panel();
-        var checklistTitle = new Label
-        {
-            Text = _viewModel.ChecklistTitle,
-            Dock = DockStyle.Top,
-            Height = HandshakeLayout.ChecklistTitleHeight,
-            Font = Theme.Typography.BodyStrong(11F),
-            ForeColor = Theme.Colors.TextPrimary
-        };
-        var checklist = new Label
-        {
-            Text = _viewModel.ChecklistBody,
-            Dock = DockStyle.Fill,
-            Font = Theme.Typography.Body(9.3F),
-            ForeColor = Theme.Colors.TextSecondary
-        };
-        sideContent.Controls.Add(checklist);
-        sideContent.Controls.Add(checklistTitle);
-
-        return UiScaffold.BuildHero(
-            _viewModel.HeroBadge,
-            Theme.Sizes.SupportBadge,
-            _viewModel.HeroTitle,
-            _viewModel.HeroDescription,
-            sideContent,
-            sideWidth: 240);
-    }
-
-    private Control BuildFormCard()
-    {
-        var card = UiScaffold.BuildSectionCard(new Padding(Theme.Spacing.Xxl), HandshakeLayout.FormCardMargin);
-        var title = UiScaffold.CreateSectionTitle(_viewModel.CardTitle, HandshakeLayout.SectionTitleHeight);
-        var helper = UiScaffold.CreateSectionHelper(_viewModel.CardHelper, HandshakeLayout.SectionHelperHeight);
-
-        var form = new TableLayoutPanel
+        var host = new ElementHost
         {
             Dock = DockStyle.Fill,
-            ColumnCount = 1,
-            RowCount = 3,
-            Padding = HandshakeLayout.FormGridPadding
+            Child = _view
         };
-        form.RowStyles.Add(new RowStyle(SizeType.Percent, 33.33F));
-        form.RowStyles.Add(new RowStyle(SizeType.Percent, 33.33F));
-        form.RowStyles.Add(new RowStyle(SizeType.Percent, 33.33F));
+        Controls.Add(host);
 
-        form.Controls.Add(UiScaffold.BuildFieldBlock(_viewModel.JoinTokenField, _joinIntentToken), 0, 0);
-        form.Controls.Add(UiScaffold.BuildFieldBlock(_viewModel.DeviceField, _deviceId), 0, 1);
-        form.Controls.Add(UiScaffold.BuildFieldBlock(_viewModel.BackendField, _backendBaseUrl), 0, 2);
-
-        card.Controls.Add(form);
-        card.Controls.Add(helper);
-        card.Controls.Add(title);
-        return card;
+        _view.ConfirmRequested += OnConfirmRequested;
+        _view.CancelRequested += OnCancelRequested;
+        KeyDown += OnFormKeyDown;
     }
 
-    private Control BuildActions()
+    protected override void Dispose(bool disposing)
     {
-        var cancel = UiScaffold.CreateActionButton(_viewModel.CancelAction, ButtonStyle.Secondary, HandshakeLayout.ActionCancelWidth);
-        cancel.DialogResult = DialogResult.Cancel;
+        if (disposing)
+        {
+            _view.ConfirmRequested -= OnConfirmRequested;
+            _view.CancelRequested -= OnCancelRequested;
+            KeyDown -= OnFormKeyDown;
+        }
 
-        var run = UiScaffold.CreateActionButton(_viewModel.ConfirmAction, ButtonStyle.Primary, HandshakeLayout.ActionConfirmWidth);
-        run.DialogResult = DialogResult.OK;
+        base.Dispose(disposing);
+    }
 
-        var actions = UiScaffold.BuildActionRow(cancel, run);
-        actions.Margin = HandshakeLayout.ActionMargin;
+    private void OnConfirmRequested()
+    {
+        DialogResult = DialogResult.OK;
+        Close();
+    }
 
-        AcceptButton = run;
-        CancelButton = cancel;
-        return actions;
+    private void OnCancelRequested()
+    {
+        DialogResult = DialogResult.Cancel;
+        Close();
+    }
+
+    private void OnFormKeyDown(object? sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.Enter)
+        {
+            e.SuppressKeyPress = true;
+            OnConfirmRequested();
+            return;
+        }
+
+        if (e.KeyCode == Keys.Escape)
+        {
+            e.SuppressKeyPress = true;
+            OnCancelRequested();
+        }
     }
 }

@@ -38,8 +38,17 @@ Write-Host "Publishing UI..."
 
 Copy-Item -Path (Join-Path $serviceOut "*") -Destination $bundleDir -Recurse -Force
 
-# Preserve service dependency versions when the same file exists in UI output.
+# Prefer desktop runtime assemblies from UI output for overlapping files.
+# This avoids mixing service-only facades (e.g. WindowsBase) with WPF runtime binaries.
 $uiFiles = Get-ChildItem -Path $uiOut -Recurse -File
+$forceUiOverwriteNames = @(
+    "WindowsBase.dll",
+    "PresentationCore.dll",
+    "PresentationFramework.dll",
+    "System.Xaml.dll",
+    "wpfgfx_cor3.dll",
+    "WindowsFormsIntegration.dll"
+)
 foreach ($file in $uiFiles) {
     $relative = $file.FullName.Substring($uiOut.Length).TrimStart('\')
     $target = Join-Path $bundleDir $relative
@@ -48,7 +57,8 @@ foreach ($file in $uiFiles) {
         New-Item -ItemType Directory -Force -Path $targetDir | Out-Null
     }
 
-    if (-not (Test-Path $target)) {
+    $forceOverwrite = $forceUiOverwriteNames -contains $file.Name
+    if ($forceOverwrite -or -not (Test-Path $target)) {
         Copy-Item -Path $file.FullName -Destination $target -Force
     }
 }

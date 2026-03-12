@@ -1,4 +1,7 @@
 using System.Drawing;
+using System.ComponentModel;
+using System.Diagnostics;
+using System.IO;
 using System.Net.Http;
 using System.Net.Http.Json;
 using System.Net.Sockets;
@@ -27,6 +30,8 @@ internal sealed class TrayApplicationContext : ApplicationContext
         _hotkeyBlocker = new HotkeyBlocker();
         _dashboard = new ControlPanelForm();
         _dashboard.RefreshRequested += () => RefreshStatusAsync(showBalloon: true);
+        _dashboard.StartServiceRequested += StartLocalServiceAsync;
+        _dashboard.StopServiceRequested += StopLocalServiceAsync;
         _dashboard.ExitRequested += ExitThread;
 
         var menu = CreateTrayMenu();
@@ -222,6 +227,199 @@ internal sealed class TrayApplicationContext : ApplicationContext
         {
             _notifyIcon.Text = BuildTooltip();
         }
+    }
+
+    private async Task StartLocalServiceAsync()
+    {
+        try
+        {
+            var queryBeforeStart = RunProcessCapture("sc.exe", "query SOTExamAgentService");
+            if (queryBeforeStart.Contains("FAILED 1060", StringComparison.OrdinalIgnoreCase))
+            {
+                MessageBox.Show(
+                    UiCopy.Tray.StartServiceMissing,
+                    UiCopy.Tray.StartServiceTitle,
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+                return;
+            }
+
+            if (queryBeforeStart.Contains("RUNNING", StringComparison.OrdinalIgnoreCase))
+            {
+                _notifyIcon.ShowBalloonTip(1500, AppName, UiCopy.Tray.StartServiceStarted, ToolTipIcon.Info);
+                return;
+            }
+
+            var startOutput = RunProcessCapture("sc.exe", "start SOTExamAgentService");
+            if (startOutput.Contains("FAILED 5", StringComparison.OrdinalIgnoreCase))
+            {
+                if (!TryRunServiceCommandElevated("start"))
+                {
+                    MessageBox.Show(
+                        UiCopy.Tray.StartServiceUacDeclined,
+                        UiCopy.Tray.StartServiceTitle,
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+                    return;
+                }
+            }
+            else if (startOutput.Contains("FAILED 1060", StringComparison.OrdinalIgnoreCase))
+            {
+                MessageBox.Show(
+                    UiCopy.Tray.StartServiceMissing,
+                    UiCopy.Tray.StartServiceTitle,
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+                return;
+            }
+            else if (!startOutput.Contains("START_PENDING", StringComparison.OrdinalIgnoreCase) &&
+                     !startOutput.Contains("RUNNING", StringComparison.OrdinalIgnoreCase) &&
+                     !startOutput.Contains("FAILED 1056", StringComparison.OrdinalIgnoreCase))
+            {
+                throw new InvalidOperationException(startOutput);
+            }
+
+            _notifyIcon.ShowBalloonTip(1500, AppName, UiCopy.Tray.StartServiceStarted, ToolTipIcon.Info);
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                $"{UiCopy.Tray.StartServiceFailed}\n\n{ex.Message}",
+                UiCopy.Tray.StartServiceTitle,
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
+        }
+        finally
+        {
+            await RefreshStatusAsync(showBalloon: true);
+            FocusDashboard();
+        }
+    }
+
+    private async Task StopLocalServiceAsync()
+    {
+        try
+        {
+            var queryBeforeStop = RunProcessCapture("sc.exe", "query SOTExamAgentService");
+            if (queryBeforeStop.Contains("FAILED 1060", StringComparison.OrdinalIgnoreCase))
+            {
+                MessageBox.Show(
+                    UiCopy.Tray.StopServiceMissing,
+                    UiCopy.Tray.StopServiceTitle,
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+                return;
+            }
+
+            if (queryBeforeStop.Contains("STOPPED", StringComparison.OrdinalIgnoreCase))
+            {
+                _notifyIcon.ShowBalloonTip(1500, AppName, UiCopy.Tray.StopServiceStopped, ToolTipIcon.Info);
+                return;
+            }
+
+            var stopOutput = RunProcessCapture("sc.exe", "stop SOTExamAgentService");
+            if (stopOutput.Contains("FAILED 5", StringComparison.OrdinalIgnoreCase))
+            {
+                if (!TryRunServiceCommandElevated("stop"))
+                {
+                    MessageBox.Show(
+                        UiCopy.Tray.StopServiceUacDeclined,
+                        UiCopy.Tray.StopServiceTitle,
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+                    return;
+                }
+            }
+            else if (stopOutput.Contains("FAILED 1060", StringComparison.OrdinalIgnoreCase))
+            {
+                MessageBox.Show(
+                    UiCopy.Tray.StopServiceMissing,
+                    UiCopy.Tray.StopServiceTitle,
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+                return;
+            }
+            else if (!stopOutput.Contains("STOP_PENDING", StringComparison.OrdinalIgnoreCase) &&
+                     !stopOutput.Contains("STOPPED", StringComparison.OrdinalIgnoreCase))
+            {
+                throw new InvalidOperationException(stopOutput);
+            }
+
+            _notifyIcon.ShowBalloonTip(1500, AppName, UiCopy.Tray.StopServiceStopped, ToolTipIcon.Info);
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                $"{UiCopy.Tray.StopServiceFailed}\n\n{ex.Message}",
+                UiCopy.Tray.StopServiceTitle,
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
+        }
+        finally
+        {
+            await RefreshStatusAsync(showBalloon: true);
+            FocusDashboard();
+        }
+    }
+
+    private static bool TryRunServiceCommandElevated(string command)
+    {
+        try
+        {
+            using var process = Process.Start(new ProcessStartInfo
+            {
+                FileName = "sc.exe",
+                Arguments = $"{command} SOTExamAgentService",
+                UseShellExecute = true,
+                Verb = "runas",
+                WindowStyle = ProcessWindowStyle.Hidden
+            });
+
+            if (process is null)
+            {
+                return false;
+            }
+
+            process.WaitForExit(15000);
+            return process.ExitCode == 0;
+        }
+        catch (Win32Exception ex) when (ex.NativeErrorCode == 1223)
+        {
+            return false;
+        }
+    }
+
+    private static string RunProcessCapture(string fileName, string arguments)
+    {
+        using var process = new Process
+        {
+            StartInfo = new ProcessStartInfo
+            {
+                FileName = fileName,
+                Arguments = arguments,
+                UseShellExecute = false,
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+                CreateNoWindow = true
+            }
+        };
+
+        process.Start();
+        var stdOut = process.StandardOutput.ReadToEnd();
+        var stdErr = process.StandardError.ReadToEnd();
+        process.WaitForExit(15000);
+
+        return string.Concat(stdOut, Environment.NewLine, stdErr).Trim();
+    }
+
+    private void FocusDashboard()
+    {
+        if (_dashboard.IsDisposed)
+        {
+            return;
+        }
+
+        _dashboard.EnsureForeground();
     }
 
     private string BuildTooltip()

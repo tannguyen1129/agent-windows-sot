@@ -20,6 +20,8 @@ internal static class UiCopy
     internal static class Actions
     {
         public const string RefreshStatus = "Refresh Status";
+        public const string StartService = "Start Service";
+        public const string StopService = "Stop Service";
         public const string OpenLogs = "Open Logs";
         public const string OpenLogsFailed = "Could not open the logs folder.";
         public const string HideApp = "Hide App";
@@ -144,5 +146,15 @@ internal static class UiCopy
         public const string HandshakeRequestError = "SOTGuard could not submit the manual handshake request.";
         public const string FinishFailed = "The session could not be finished.";
         public const string FinishRequestError = "SOTGuard could not submit the finish request.";
+        public const string StartServiceTitle = "Start Local Service";
+        public const string StartServiceFailed = "SOTGuard could not start the local service.";
+        public const string StartServiceMissing = "SOTGuard Service is not installed on this machine.";
+        public const string StartServiceStarted = "SOTGuard Service is running.";
+        public const string StartServiceUacDeclined = "Service start needs administrator permission.";
+        public const string StopServiceTitle = "Stop Local Service";
+        public const string StopServiceFailed = "SOTGuard could not stop the local service.";
+        public const string StopServiceStopped = "SOTGuard Service is stopped.";
+        public const string StopServiceMissing = "SOTGuard Service is not installed on this machine.";
+        public const string StopServiceUacDeclined = "Service stop needs administrator permission.";
     }
 }

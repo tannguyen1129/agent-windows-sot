@@ -1,4 +1,11 @@
 using SOTExam.Agent.UI;
 
-ApplicationConfiguration.Initialize();
-Application.Run(new TrayApplicationContext());
+internal static class Program
+{
+    [STAThread]
+    private static void Main()
+    {
+        ApplicationConfiguration.Initialize();
+        Application.Run(new TrayApplicationContext());
+    }
+}

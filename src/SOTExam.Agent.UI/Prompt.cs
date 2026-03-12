@@ -1,3 +1,5 @@
+using System.Windows.Forms.Integration;
+
 namespace SOTExam.Agent.UI;
 
 internal static class Prompt
@@ -5,75 +7,83 @@ internal static class Prompt
     public static string? Show(string title, string defaultValue)
     {
         var viewModel = PromptViewModelFactory.Create(title, defaultValue);
+        using var form = new PromptDialogForm(viewModel);
+        return form.ShowDialog() == DialogResult.OK ? form.Value : null;
+    }
+}
 
-        using var form = new Form
+internal sealed class PromptDialogForm : Form
+{
+    private readonly PromptView _view;
+
+    public string Value => _view.Value;
+
+    internal PromptDialogForm(PromptViewModel viewModel)
+    {
+        _view = new PromptView(viewModel);
+
+        Text = viewModel.WindowTitle;
+        StartPosition = FormStartPosition.CenterParent;
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
+        MinimizeBox = false;
+        ShowInTaskbar = false;
+        ClientSize = Theme.Sizes.PromptWindow;
+        MinimumSize = Theme.Sizes.PromptWindow;
+        BackColor = Theme.Colors.AppBackground;
+        Font = Theme.Typography.Body();
+        Icon = UiComponents.LoadFormIcon();
+        KeyPreview = true;
+
+        var host = new ElementHost
         {
-            Text = viewModel.WindowTitle,
-            StartPosition = FormStartPosition.CenterParent,
-            FormBorderStyle = FormBorderStyle.FixedSingle,
-            MaximizeBox = false,
-            MinimizeBox = false,
-            ShowInTaskbar = false,
-            ClientSize = Theme.Sizes.PromptWindow,
-            MinimumSize = Theme.Sizes.PromptWindow,
-            BackColor = Theme.Colors.AppBackground,
-            Font = Theme.Typography.Body(),
-            Icon = UiComponents.LoadFormIcon()
+            Dock = DockStyle.Fill,
+            Child = _view
         };
+        Controls.Add(host);
 
-        var root = UiScaffold.CreateRoot(
-            PromptLayout.RootPadding,
-            PromptLayout.TopBarHeight,
-            PromptLayout.HeroHeight,
-            0,
-            Theme.Sizes.PromptFooterHeight);
+        _view.ConfirmRequested += OnConfirmRequested;
+        _view.CancelRequested += OnCancelRequested;
+        KeyDown += OnFormKeyDown;
+    }
 
-        var card = UiScaffold.BuildSectionCard(new Padding(Theme.Spacing.Xl));
-        var fieldLabel = new Label
+    protected override void Dispose(bool disposing)
+    {
+        if (disposing)
         {
-            Text = viewModel.InputField.Label,
-            Dock = DockStyle.Top,
-            Height = PromptLayout.TitleHeight,
-            Font = Theme.Typography.BodyStrong(),
-            ForeColor = Theme.Colors.TextPrimary
-        };
-        var fieldHelper = new Label
+            _view.ConfirmRequested -= OnConfirmRequested;
+            _view.CancelRequested -= OnCancelRequested;
+            KeyDown -= OnFormKeyDown;
+        }
+
+        base.Dispose(disposing);
+    }
+
+    private void OnConfirmRequested()
+    {
+        DialogResult = DialogResult.OK;
+        Close();
+    }
+
+    private void OnCancelRequested()
+    {
+        DialogResult = DialogResult.Cancel;
+        Close();
+    }
+
+    private void OnFormKeyDown(object? sender, KeyEventArgs e)
+    {
+        if (e.KeyCode == Keys.Enter)
         {
-            Text = viewModel.InputField.HelperText,
-            Dock = DockStyle.Bottom,
-            Height = PromptLayout.HelperHeight,
-            Font = Theme.Typography.Body(8.8F),
-            ForeColor = Theme.Colors.TextMuted
-        };
-        var shell = UiScaffold.BuildFieldShell();
-        var text = UiScaffold.CreateInput(viewModel.InputField);
-        shell.Controls.Add(text);
-        card.Controls.Add(fieldHelper);
-        card.Controls.Add(shell);
-        card.Controls.Add(fieldLabel);
+            e.SuppressKeyPress = true;
+            OnConfirmRequested();
+            return;
+        }
 
-        var cancel = UiScaffold.CreateActionButton(viewModel.CancelAction, ButtonStyle.Secondary, PromptLayout.CancelWidth);
-        cancel.DialogResult = DialogResult.Cancel;
-        var confirm = UiScaffold.CreateActionButton(viewModel.ConfirmAction, ButtonStyle.Primary, PromptLayout.ConfirmWidth);
-        confirm.DialogResult = DialogResult.OK;
-        var actions = UiScaffold.BuildActionRow(cancel, confirm);
-
-        root.Controls.Add(UiScaffold.BuildTopBar(viewModel.TopBarTitle, viewModel.TopBarSubtitle), 0, 0);
-        root.Controls.Add(UiScaffold.BuildHero(
-            viewModel.HeroBadge,
-            Theme.Sizes.PromptBadge,
-            viewModel.HeroTitle,
-            viewModel.HeroDescription,
-            null,
-            padding: new Padding(Theme.Spacing.Xl),
-            titleSize: new Size(300, 34),
-            descriptionSize: new Size(360, 40)), 0, 1);
-        root.Controls.Add(card, 0, 2);
-        root.Controls.Add(actions, 0, 3);
-        form.Controls.Add(root);
-        form.AcceptButton = confirm;
-        form.CancelButton = cancel;
-
-        return form.ShowDialog() == DialogResult.OK ? text.Text.Trim() : null;
+        if (e.KeyCode == Keys.Escape)
+        {
+            e.SuppressKeyPress = true;
+            OnCancelRequested();
+        }
     }
 }
