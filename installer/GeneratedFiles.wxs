@@ -1,0 +1,1667 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Fragment>
+    <DirectoryRef Id="INSTALLFOLDER">
+      <Component Id="cmp_Accessibility.dll_a722cb71" Guid="*">
+        <File Id="fil_Accessibility.dll_a722cb71" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Accessibility.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_appsettings.Development.json_2e717f62" Guid="*">
+        <File Id="fil_appsettings.Development.json_2e717f62" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\appsettings.Development.json" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_appsettings.json_d3ceffcf" Guid="*">
+        <File Id="fil_appsettings.json_d3ceffcf" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\appsettings.json" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_aspnetcorev2_inprocess.dll_57c8a98d" Guid="*">
+        <File Id="fil_aspnetcorev2_inprocess.dll_57c8a98d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\aspnetcorev2_inprocess.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_clretwrc.dll_49e2267f" Guid="*">
+        <File Id="fil_clretwrc.dll_49e2267f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\clretwrc.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_clrgc.dll_d3ba62f8" Guid="*">
+        <File Id="fil_clrgc.dll_d3ba62f8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\clrgc.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_clrjit.dll_5434fa05" Guid="*">
+        <File Id="fil_clrjit.dll_5434fa05" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\clrjit.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_configure_service_recovery.ps1_50153fd6" Guid="*">
+        <File Id="fil_configure_service_recovery.ps1_50153fd6" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\configure-service-recovery.ps1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_coreclr.dll_21167760" Guid="*">
+        <File Id="fil_coreclr.dll_21167760" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\coreclr.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_createdump.exe_fc3d6c97" Guid="*">
+        <File Id="fil_createdump.exe_fc3d6c97" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\createdump.exe" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_D3DCompiler_47_cor3.dll_6969e309" Guid="*">
+        <File Id="fil_D3DCompiler_47_cor3.dll_6969e309" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\D3DCompiler_47_cor3.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_DirectWriteForwarder.dll_c3dd493b" Guid="*">
+        <File Id="fil_DirectWriteForwarder.dll_c3dd493b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\DirectWriteForwarder.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_e_sqlite3.dll_bd8721bb" Guid="*">
+        <File Id="fil_e_sqlite3.dll_bd8721bb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\e_sqlite3.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_hostfxr.dll_09b5cec0" Guid="*">
+        <File Id="fil_hostfxr.dll_09b5cec0" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\hostfxr.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_hostpolicy.dll_a177d83f" Guid="*">
+        <File Id="fil_hostpolicy.dll_a177d83f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\hostpolicy.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_install_service.ps1_ec7999fe" Guid="*">
+        <File Id="fil_install_service.ps1_ec7999fe" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\install-service.ps1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_logo_sot_vdi.png_24f96f92" Guid="*">
+        <File Id="fil_logo_sot_vdi.png_24f96f92" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\logo-sot-vdi.png" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Antiforgery.dll_ed1edd60" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Antiforgery.dll_ed1edd60" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Antiforgery.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authentication.Abstractions.dll_4034dc8d" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authentication.Abstractions.dll_4034dc8d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authentication.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authentication.BearerToken.dll_7e60ecb2" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authentication.BearerToken.dll_7e60ecb2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authentication.BearerToken.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authentication.Cookies.dll_3905313f" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authentication.Cookies.dll_3905313f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authentication.Cookies.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authentication.Core.dll_ffdf8dff" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authentication.Core.dll_ffdf8dff" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authentication.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authentication.dll_54bc36d1" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authentication.dll_54bc36d1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authentication.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authentication.OAuth.dll_b4b25239" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authentication.OAuth.dll_b4b25239" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authentication.OAuth.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authorization.dll_267e21ba" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authorization.dll_267e21ba" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authorization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Authorization.Policy.dll_3d72d202" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Authorization.Policy.dll_3d72d202" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Authorization.Policy.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Components.Authorization.dll_eabfd7cf" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Components.Authorization.dll_eabfd7cf" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Components.Authorization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Components.dll_1fc4ee7b" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Components.dll_1fc4ee7b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Components.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Components.Endpoints.dll_7b808e69" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Components.Endpoints.dll_7b808e69" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Components.Endpoints.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Components.Forms.dll_4f5feaaf" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Components.Forms.dll_4f5feaaf" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Components.Forms.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Components.Server.dll_51cca451" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Components.Server.dll_51cca451" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Components.Server.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Components.Web.dll_b7616021" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Components.Web.dll_b7616021" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Components.Web.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Connections.Abstractions.dll_574f9304" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Connections.Abstractions.dll_574f9304" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Connections.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.CookiePolicy.dll_9138b51e" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.CookiePolicy.dll_9138b51e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.CookiePolicy.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Cors.dll_581c7297" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Cors.dll_581c7297" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Cors.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Cryptography.Internal.dll_218ba131" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Cryptography.Internal.dll_218ba131" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Cryptography.Internal.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Cryptography.KeyDerivation.dll_c60c21c1" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Cryptography.KeyDerivation.dll_c60c21c1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.DataProtection.Abstractions.dll_77950ef1" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.DataProtection.Abstractions.dll_77950ef1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.DataProtection.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.DataProtection.dll_190df86f" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.DataProtection.dll_190df86f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.DataProtection.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.DataProtection.Extensions.dll_cc08d58f" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.DataProtection.Extensions.dll_cc08d58f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.DataProtection.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Diagnostics.Abstractions.dll_a4b2b6e4" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Diagnostics.Abstractions.dll_a4b2b6e4" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Diagnostics.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Diagnostics.dll_748eddc2" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Diagnostics.dll_748eddc2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Diagnostics.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Diagnostics.HealthChecks.dll_a0443582" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Diagnostics.HealthChecks.dll_a0443582" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.dll_746633fa" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.dll_746633fa" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.HostFiltering.dll_b24a4b2f" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.HostFiltering.dll_b24a4b2f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.HostFiltering.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Hosting.Abstractions.dll_9fe9b37f" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Hosting.Abstractions.dll_9fe9b37f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Hosting.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Hosting.dll_05f8306a" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Hosting.dll_05f8306a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Hosting.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Hosting.Server.Abstractions.dll_155ab0a3" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Hosting.Server.Abstractions.dll_155ab0a3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Html.Abstractions.dll_18e14342" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Html.Abstractions.dll_18e14342" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Html.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Http.Abstractions.dll_903ac8b5" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Http.Abstractions.dll_903ac8b5" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Http.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Http.Connections.Common.dll_9c4603c2" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Http.Connections.Common.dll_9c4603c2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Http.Connections.Common.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Http.Connections.dll_195db163" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Http.Connections.dll_195db163" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Http.Connections.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Http.dll_56a7e733" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Http.dll_56a7e733" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Http.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Http.Extensions.dll_c9730609" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Http.Extensions.dll_c9730609" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Http.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Http.Features.dll_308ca52d" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Http.Features.dll_308ca52d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Http.Features.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Http.Results.dll_c427fc4d" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Http.Results.dll_c427fc4d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Http.Results.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.HttpLogging.dll_63bdc6a0" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.HttpLogging.dll_63bdc6a0" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.HttpLogging.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.HttpOverrides.dll_a7f2d33b" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.HttpOverrides.dll_a7f2d33b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.HttpOverrides.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.HttpsPolicy.dll_b96ecbd7" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.HttpsPolicy.dll_b96ecbd7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.HttpsPolicy.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Identity.dll_d79dc018" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Identity.dll_d79dc018" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Identity.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Localization.dll_31f49887" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Localization.dll_31f49887" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Localization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Localization.Routing.dll_88b8a565" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Localization.Routing.dll_88b8a565" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Localization.Routing.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Metadata.dll_b42183bf" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Metadata.dll_b42183bf" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Metadata.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.Abstractions.dll_8f93877c" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.Abstractions.dll_8f93877c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.ApiExplorer.dll_e7296b93" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.ApiExplorer.dll_e7296b93" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.ApiExplorer.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.Core.dll_99ace564" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.Core.dll_99ace564" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.Cors.dll_d268f406" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.Cors.dll_d268f406" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.Cors.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.DataAnnotations.dll_9458973f" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.DataAnnotations.dll_9458973f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.DataAnnotations.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.dll_84d6c906" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.dll_84d6c906" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.Formatters.Json.dll_e17a0d02" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.Formatters.Json.dll_e17a0d02" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.Formatters.Json.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.Formatters.Xml.dll_a9cf3115" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.Formatters.Xml.dll_a9cf3115" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.Localization.dll_14676bbe" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.Localization.dll_14676bbe" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.Localization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.Razor.dll_ec480b8a" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.Razor.dll_ec480b8a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.Razor.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.RazorPages.dll_ef31c0d3" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.RazorPages.dll_ef31c0d3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.RazorPages.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.TagHelpers.dll_b33e85c9" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.TagHelpers.dll_b33e85c9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.TagHelpers.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Mvc.ViewFeatures.dll_65ad7777" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Mvc.ViewFeatures.dll_65ad7777" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Mvc.ViewFeatures.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.OutputCaching.dll_91c82467" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.OutputCaching.dll_91c82467" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.OutputCaching.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.RateLimiting.dll_eae658ec" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.RateLimiting.dll_eae658ec" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.RateLimiting.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Razor.dll_006b39d2" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Razor.dll_006b39d2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Razor.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Razor.Runtime.dll_abaa91c7" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Razor.Runtime.dll_abaa91c7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Razor.Runtime.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.RequestDecompression.dll_44bce8d9" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.RequestDecompression.dll_44bce8d9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.RequestDecompression.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_icrosoft.AspNetCore.ResponseCaching.Abstractions.dll_b32ea062" Guid="*">
+        <File Id="fil_icrosoft.AspNetCore.ResponseCaching.Abstractions.dll_b32ea062" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.ResponseCaching.dll_bbaf0abd" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.ResponseCaching.dll_bbaf0abd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.ResponseCaching.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.ResponseCompression.dll_d0af7823" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.ResponseCompression.dll_d0af7823" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.ResponseCompression.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Rewrite.dll_e263c0e9" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Rewrite.dll_e263c0e9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Rewrite.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Routing.Abstractions.dll_1fa48e66" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Routing.Abstractions.dll_1fa48e66" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Routing.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Routing.dll_076d1157" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Routing.dll_076d1157" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Routing.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Server.HttpSys.dll_09814f3c" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Server.HttpSys.dll_09814f3c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.HttpSys.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Server.IIS.dll_b478fcd2" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Server.IIS.dll_b478fcd2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.IIS.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Server.IISIntegration.dll_8f348841" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Server.IISIntegration.dll_8f348841" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.IISIntegration.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Server.Kestrel.Core.dll_659a83fa" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Server.Kestrel.Core.dll_659a83fa" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.Kestrel.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Server.Kestrel.dll_264bfe86" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Server.Kestrel.dll_264bfe86" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.Kestrel.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_t.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll_cc16ca79" Guid="*">
+        <File Id="fil_t.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll_cc16ca79" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_crosoft.AspNetCore.Server.Kestrel.Transport.Quic.dll_7299c402" Guid="*">
+        <File Id="fil_crosoft.AspNetCore.Server.Kestrel.Transport.Quic.dll_7299c402" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_soft.AspNetCore.Server.Kestrel.Transport.Sockets.dll_2f6e67e8" Guid="*">
+        <File Id="fil_soft.AspNetCore.Server.Kestrel.Transport.Sockets.dll_2f6e67e8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.Session.dll_9622b201" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.Session.dll_9622b201" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.Session.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.SignalR.Common.dll_cc8811c1" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.SignalR.Common.dll_cc8811c1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.SignalR.Common.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.SignalR.Core.dll_65cc7929" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.SignalR.Core.dll_65cc7929" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.SignalR.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.SignalR.dll_26d24b06" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.SignalR.dll_26d24b06" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.SignalR.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.SignalR.Protocols.Json.dll_258ff79e" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.SignalR.Protocols.Json.dll_258ff79e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.SignalR.Protocols.Json.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.StaticFiles.dll_ea22fc7e" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.StaticFiles.dll_ea22fc7e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.StaticFiles.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.WebSockets.dll_3b7cfe5f" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.WebSockets.dll_3b7cfe5f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.WebSockets.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.AspNetCore.WebUtilities.dll_d327da38" Guid="*">
+        <File Id="fil_Microsoft.AspNetCore.WebUtilities.dll_d327da38" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.AspNetCore.WebUtilities.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.CSharp.dll_27555128" Guid="*">
+        <File Id="fil_Microsoft.CSharp.dll_27555128" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.CSharp.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Data.Sqlite.dll_33256abc" Guid="*">
+        <File Id="fil_Microsoft.Data.Sqlite.dll_33256abc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Data.Sqlite.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.DiaSymReader.Native.amd64.dll_ac3fd9ef" Guid="*">
+        <File Id="fil_Microsoft.DiaSymReader.Native.amd64.dll_ac3fd9ef" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.DiaSymReader.Native.amd64.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Caching.Abstractions.dll_1d376cbb" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Caching.Abstractions.dll_1d376cbb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Caching.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Caching.Memory.dll_3a2abe19" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Caching.Memory.dll_3a2abe19" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Caching.Memory.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.Abstractions.dll_4bb6bd1a" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.Abstractions.dll_4bb6bd1a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.Binder.dll_8b0f92da" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.Binder.dll_8b0f92da" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.Binder.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.CommandLine.dll_f96908ca" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.CommandLine.dll_f96908ca" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.CommandLine.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.dll_71ef331f" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.dll_71ef331f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_ft.Extensions.Configuration.EnvironmentVariables.dll_be8713bb" Guid="*">
+        <File Id="fil_ft.Extensions.Configuration.EnvironmentVariables.dll_be8713bb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.EnvironmentVariables.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_icrosoft.Extensions.Configuration.FileExtensions.dll_898748cc" Guid="*">
+        <File Id="fil_icrosoft.Extensions.Configuration.FileExtensions.dll_898748cc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.FileExtensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.Ini.dll_5065a410" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.Ini.dll_5065a410" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.Ini.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.Json.dll_b2d67b68" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.Json.dll_b2d67b68" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.Json.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.KeyPerFile.dll_f1551049" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.KeyPerFile.dll_f1551049" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.KeyPerFile.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.UserSecrets.dll_6a931da4" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.UserSecrets.dll_6a931da4" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.UserSecrets.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Configuration.Xml.dll_4c9c2247" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Configuration.Xml.dll_4c9c2247" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Configuration.Xml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_soft.Extensions.DependencyInjection.Abstractions.dll_5a0a4789" Guid="*">
+        <File Id="fil_soft.Extensions.DependencyInjection.Abstractions.dll_5a0a4789" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.DependencyInjection.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.DependencyInjection.dll_a92ac208" Guid="*">
+        <File Id="fil_Microsoft.Extensions.DependencyInjection.dll_a92ac208" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.DependencyInjection.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.DependencyModel.dll_e82fa56f" Guid="*">
+        <File Id="fil_Microsoft.Extensions.DependencyModel.dll_e82fa56f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.DependencyModel.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Diagnostics.Abstractions.dll_df02cc9c" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Diagnostics.Abstractions.dll_df02cc9c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Diagnostics.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Diagnostics.dll_f351fcd5" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Diagnostics.dll_f351fcd5" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Diagnostics.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Extensions.Diagnostics.HealthChecks.Abstractions.dll_67f00e15" Guid="*">
+        <File Id="fil_Extensions.Diagnostics.HealthChecks.Abstractions.dll_67f00e15" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Diagnostics.HealthChecks.dll_22e49415" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Diagnostics.HealthChecks.dll_22e49415" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Diagnostics.HealthChecks.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Features.dll_d382f9f9" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Features.dll_d382f9f9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Features.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.FileProviders.Abstractions.dll_947c981f" Guid="*">
+        <File Id="fil_Microsoft.Extensions.FileProviders.Abstractions.dll_947c981f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.FileProviders.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.FileProviders.Composite.dll_62eb876c" Guid="*">
+        <File Id="fil_Microsoft.Extensions.FileProviders.Composite.dll_62eb876c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.FileProviders.Composite.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.FileProviders.Embedded.dll_a5a04e64" Guid="*">
+        <File Id="fil_Microsoft.Extensions.FileProviders.Embedded.dll_a5a04e64" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.FileProviders.Embedded.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.FileProviders.Physical.dll_1e673d79" Guid="*">
+        <File Id="fil_Microsoft.Extensions.FileProviders.Physical.dll_1e673d79" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.FileProviders.Physical.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.FileSystemGlobbing.dll_db976c78" Guid="*">
+        <File Id="fil_Microsoft.Extensions.FileSystemGlobbing.dll_db976c78" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.FileSystemGlobbing.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Hosting.Abstractions.dll_57f0e688" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Hosting.Abstractions.dll_57f0e688" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Hosting.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Hosting.dll_081701ba" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Hosting.dll_081701ba" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Hosting.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Hosting.WindowsServices.dll_cbf25473" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Hosting.WindowsServices.dll_cbf25473" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Hosting.WindowsServices.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Http.dll_35eb2b78" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Http.dll_35eb2b78" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Http.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Identity.Core.dll_f79e90e8" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Identity.Core.dll_f79e90e8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Identity.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Identity.Stores.dll_0ac99e77" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Identity.Stores.dll_0ac99e77" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Identity.Stores.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Localization.Abstractions.dll_46be6535" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Localization.Abstractions.dll_46be6535" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Localization.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Localization.dll_b0539043" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Localization.dll_b0539043" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Localization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.Abstractions.dll_3b406b2e" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.Abstractions.dll_3b406b2e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.Abstractions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.Configuration.dll_5fcf3a75" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.Configuration.dll_5fcf3a75" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.Configuration.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.Console.dll_fd7acfef" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.Console.dll_fd7acfef" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.Console.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.Debug.dll_6a22afea" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.Debug.dll_6a22afea" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.Debug.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.dll_3d6ebe2f" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.dll_3d6ebe2f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.EventLog.dll_f642dcb2" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.EventLog.dll_f642dcb2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.EventLog.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.EventSource.dll_7f1bbebe" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.EventSource.dll_7f1bbebe" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.EventSource.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Logging.TraceSource.dll_64785cf1" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Logging.TraceSource.dll_64785cf1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Logging.TraceSource.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.ObjectPool.dll_75b531cd" Guid="*">
+        <File Id="fil_Microsoft.Extensions.ObjectPool.dll_75b531cd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.ObjectPool.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_osoft.Extensions.Options.ConfigurationExtensions.dll_0bb0f4c8" Guid="*">
+        <File Id="fil_osoft.Extensions.Options.ConfigurationExtensions.dll_0bb0f4c8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Options.ConfigurationExtensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Options.DataAnnotations.dll_27bbdd13" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Options.DataAnnotations.dll_27bbdd13" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Options.DataAnnotations.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Options.dll_ec469090" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Options.dll_ec469090" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Options.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.Primitives.dll_8171a4fa" Guid="*">
+        <File Id="fil_Microsoft.Extensions.Primitives.dll_8171a4fa" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Extensions.WebEncoders.dll_891f0ed0" Guid="*">
+        <File Id="fil_Microsoft.Extensions.WebEncoders.dll_891f0ed0" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Extensions.WebEncoders.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.JSInterop.dll_e57ba408" Guid="*">
+        <File Id="fil_Microsoft.JSInterop.dll_e57ba408" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.JSInterop.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Net.Http.Headers.dll_568f0cbb" Guid="*">
+        <File Id="fil_Microsoft.Net.Http.Headers.dll_568f0cbb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Net.Http.Headers.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.VisualBasic.Core.dll_e479bc07" Guid="*">
+        <File Id="fil_Microsoft.VisualBasic.Core.dll_e479bc07" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.VisualBasic.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.VisualBasic.dll_187de234" Guid="*">
+        <File Id="fil_Microsoft.VisualBasic.dll_187de234" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.VisualBasic.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.VisualBasic.Forms.dll_876b54a1" Guid="*">
+        <File Id="fil_Microsoft.VisualBasic.Forms.dll_876b54a1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.VisualBasic.Forms.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Win32.Primitives.dll_bc4dfabc" Guid="*">
+        <File Id="fil_Microsoft.Win32.Primitives.dll_bc4dfabc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Win32.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Win32.Registry.AccessControl.dll_a573adca" Guid="*">
+        <File Id="fil_Microsoft.Win32.Registry.AccessControl.dll_a573adca" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Win32.Registry.AccessControl.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Win32.Registry.dll_2353e68b" Guid="*">
+        <File Id="fil_Microsoft.Win32.Registry.dll_2353e68b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Win32.Registry.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Win32.SystemEvents.dll_41f29b54" Guid="*">
+        <File Id="fil_Microsoft.Win32.SystemEvents.dll_41f29b54" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Win32.SystemEvents.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Microsoft.Windows.SDK.NET.dll_e9ce60b4" Guid="*">
+        <File Id="fil_Microsoft.Windows.SDK.NET.dll_e9ce60b4" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Microsoft.Windows.SDK.NET.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_mscordaccore.dll_8c66df24" Guid="*">
+        <File Id="fil_mscordaccore.dll_8c66df24" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\mscordaccore.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_mscordaccore_amd64_amd64_8.0.2426.7010.dll_b1efa499" Guid="*">
+        <File Id="fil_mscordaccore_amd64_amd64_8.0.2426.7010.dll_b1efa499" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\mscordaccore_amd64_amd64_8.0.2426.7010.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_mscordbi.dll_bc5f2af8" Guid="*">
+        <File Id="fil_mscordbi.dll_bc5f2af8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\mscordbi.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_mscorlib.dll_137265d3" Guid="*">
+        <File Id="fil_mscorlib.dll_137265d3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\mscorlib.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_mscorrc.dll_40c15684" Guid="*">
+        <File Id="fil_mscorrc.dll_40c15684" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\mscorrc.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_msquic.dll_0bd7b8e8" Guid="*">
+        <File Id="fil_msquic.dll_0bd7b8e8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\msquic.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_netstandard.dll_a98b9c02" Guid="*">
+        <File Id="fil_netstandard.dll_a98b9c02" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\netstandard.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PenImc_cor3.dll_3823248a" Guid="*">
+        <File Id="fil_PenImc_cor3.dll_3823248a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PenImc_cor3.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationCore.dll_82929269" Guid="*">
+        <File Id="fil_PresentationCore.dll_82929269" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationCore.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework_SystemCore.dll_7f31bc4e" Guid="*">
+        <File Id="fil_PresentationFramework_SystemCore.dll_7f31bc4e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework-SystemCore.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework_SystemData.dll_c6f5b25a" Guid="*">
+        <File Id="fil_PresentationFramework_SystemData.dll_c6f5b25a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework-SystemData.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework_SystemDrawing.dll_80de09ed" Guid="*">
+        <File Id="fil_PresentationFramework_SystemDrawing.dll_80de09ed" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework-SystemDrawing.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework_SystemXml.dll_3655e279" Guid="*">
+        <File Id="fil_PresentationFramework_SystemXml.dll_3655e279" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework-SystemXml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework_SystemXmlLinq.dll_9ea09d18" Guid="*">
+        <File Id="fil_PresentationFramework_SystemXmlLinq.dll_9ea09d18" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework-SystemXmlLinq.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework.Aero.dll_1c1e135c" Guid="*">
+        <File Id="fil_PresentationFramework.Aero.dll_1c1e135c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework.Aero.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework.Aero2.dll_9abab7ff" Guid="*">
+        <File Id="fil_PresentationFramework.Aero2.dll_9abab7ff" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework.Aero2.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework.AeroLite.dll_83cf7f0a" Guid="*">
+        <File Id="fil_PresentationFramework.AeroLite.dll_83cf7f0a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework.AeroLite.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework.Classic.dll_31ac6163" Guid="*">
+        <File Id="fil_PresentationFramework.Classic.dll_31ac6163" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework.Classic.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework.dll_d7aa2eed" Guid="*">
+        <File Id="fil_PresentationFramework.dll_d7aa2eed" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework.Luna.dll_93428763" Guid="*">
+        <File Id="fil_PresentationFramework.Luna.dll_93428763" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework.Luna.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationFramework.Royale.dll_f42b1b86" Guid="*">
+        <File Id="fil_PresentationFramework.Royale.dll_f42b1b86" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationFramework.Royale.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationNative_cor3.dll_f2642502" Guid="*">
+        <File Id="fil_PresentationNative_cor3.dll_f2642502" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationNative_cor3.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_PresentationUI.dll_ee06d1ef" Guid="*">
+        <File Id="fil_PresentationUI.dll_ee06d1ef" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\PresentationUI.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_ReachFramework.dll_038bd250" Guid="*">
+        <File Id="fil_ReachFramework.dll_038bd250" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\ReachFramework.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_register_ui_startup.ps1_0d8a6794" Guid="*">
+        <File Id="fil_register_ui_startup.ps1_0d8a6794" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\register-ui-startup.ps1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.AspNetCore.dll_747eec2b" Guid="*">
+        <File Id="fil_Serilog.AspNetCore.dll_747eec2b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.AspNetCore.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.dll_b83bbd21" Guid="*">
+        <File Id="fil_Serilog.dll_b83bbd21" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.Extensions.Hosting.dll_cbf691f4" Guid="*">
+        <File Id="fil_Serilog.Extensions.Hosting.dll_cbf691f4" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.Extensions.Hosting.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.Extensions.Logging.dll_57775dcb" Guid="*">
+        <File Id="fil_Serilog.Extensions.Logging.dll_57775dcb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.Extensions.Logging.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.Formatting.Compact.dll_b5aed8d7" Guid="*">
+        <File Id="fil_Serilog.Formatting.Compact.dll_b5aed8d7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.Formatting.Compact.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.Settings.Configuration.dll_7a470838" Guid="*">
+        <File Id="fil_Serilog.Settings.Configuration.dll_7a470838" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.Settings.Configuration.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.Sinks.Console.dll_e99ee78a" Guid="*">
+        <File Id="fil_Serilog.Sinks.Console.dll_e99ee78a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.Sinks.Console.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.Sinks.Debug.dll_486dae46" Guid="*">
+        <File Id="fil_Serilog.Sinks.Debug.dll_486dae46" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.Sinks.Debug.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_Serilog.Sinks.File.dll_92a085da" Guid="*">
+        <File Id="fil_Serilog.Sinks.File.dll_92a085da" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\Serilog.Sinks.File.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.Service.deps.json_aa5d0edb" Guid="*">
+        <File Id="fil_SOTExam.Agent.Service.deps.json_aa5d0edb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.Service.deps.json" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.Service.dll_f5e80aae" Guid="*">
+        <File Id="fil_SOTExam.Agent.Service.dll_f5e80aae" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.Service.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.Service.pdb_c3a31b75" Guid="*">
+        <File Id="fil_SOTExam.Agent.Service.pdb_c3a31b75" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.Service.pdb" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.Service.runtimeconfig.json_ec3df1af" Guid="*">
+        <File Id="fil_SOTExam.Agent.Service.runtimeconfig.json_ec3df1af" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.Service.runtimeconfig.json" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.Service.staticwebassets.endpoints.json_f2b1e8b9" Guid="*">
+        <File Id="fil_SOTExam.Agent.Service.staticwebassets.endpoints.json_f2b1e8b9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.Service.staticwebassets.endpoints.json" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.UI.deps.json_2100b47a" Guid="*">
+        <File Id="fil_SOTExam.Agent.UI.deps.json_2100b47a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.UI.deps.json" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.UI.dll_1e9976c2" Guid="*">
+        <File Id="fil_SOTExam.Agent.UI.dll_1e9976c2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.UI.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.UI.pdb_77baa012" Guid="*">
+        <File Id="fil_SOTExam.Agent.UI.pdb_77baa012" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.UI.pdb" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SOTExam.Agent.UI.runtimeconfig.json_38ac40e8" Guid="*">
+        <File Id="fil_SOTExam.Agent.UI.runtimeconfig.json_38ac40e8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SOTExam.Agent.UI.runtimeconfig.json" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_sot_vdi.png_60af1089" Guid="*">
+        <File Id="fil_sot_vdi.png_60af1089" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\sot_vdi.png" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SQLitePCLRaw.batteries_v2.dll_d6f8457c" Guid="*">
+        <File Id="fil_SQLitePCLRaw.batteries_v2.dll_d6f8457c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SQLitePCLRaw.batteries_v2.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SQLitePCLRaw.core.dll_56bab8c5" Guid="*">
+        <File Id="fil_SQLitePCLRaw.core.dll_56bab8c5" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SQLitePCLRaw.core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_SQLitePCLRaw.provider.e_sqlite3.dll_bdfa2f79" Guid="*">
+        <File Id="fil_SQLitePCLRaw.provider.e_sqlite3.dll_bdfa2f79" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\SQLitePCLRaw.provider.e_sqlite3.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.AppContext.dll_b02f3d94" Guid="*">
+        <File Id="fil_System.AppContext.dll_b02f3d94" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.AppContext.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Buffers.dll_9f6277c7" Guid="*">
+        <File Id="fil_System.Buffers.dll_9f6277c7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Buffers.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.CodeDom.dll_2b0a9e16" Guid="*">
+        <File Id="fil_System.CodeDom.dll_2b0a9e16" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.CodeDom.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Collections.Concurrent.dll_1c7750ff" Guid="*">
+        <File Id="fil_System.Collections.Concurrent.dll_1c7750ff" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Collections.Concurrent.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Collections.dll_4db77f36" Guid="*">
+        <File Id="fil_System.Collections.dll_4db77f36" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Collections.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Collections.Immutable.dll_fcf15524" Guid="*">
+        <File Id="fil_System.Collections.Immutable.dll_fcf15524" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Collections.Immutable.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Collections.NonGeneric.dll_bd7952c2" Guid="*">
+        <File Id="fil_System.Collections.NonGeneric.dll_bd7952c2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Collections.NonGeneric.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Collections.Specialized.dll_c3477efc" Guid="*">
+        <File Id="fil_System.Collections.Specialized.dll_c3477efc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Collections.Specialized.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ComponentModel.Annotations.dll_47ef5eee" Guid="*">
+        <File Id="fil_System.ComponentModel.Annotations.dll_47ef5eee" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ComponentModel.Annotations.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ComponentModel.DataAnnotations.dll_60a73e5e" Guid="*">
+        <File Id="fil_System.ComponentModel.DataAnnotations.dll_60a73e5e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ComponentModel.DataAnnotations.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ComponentModel.dll_2b229f72" Guid="*">
+        <File Id="fil_System.ComponentModel.dll_2b229f72" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ComponentModel.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ComponentModel.EventBasedAsync.dll_fd10d134" Guid="*">
+        <File Id="fil_System.ComponentModel.EventBasedAsync.dll_fd10d134" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ComponentModel.EventBasedAsync.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ComponentModel.Primitives.dll_d585bc37" Guid="*">
+        <File Id="fil_System.ComponentModel.Primitives.dll_d585bc37" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ComponentModel.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ComponentModel.TypeConverter.dll_915da2f1" Guid="*">
+        <File Id="fil_System.ComponentModel.TypeConverter.dll_915da2f1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ComponentModel.TypeConverter.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Configuration.ConfigurationManager.dll_82079eef" Guid="*">
+        <File Id="fil_System.Configuration.ConfigurationManager.dll_82079eef" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Configuration.ConfigurationManager.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Configuration.dll_c8c42624" Guid="*">
+        <File Id="fil_System.Configuration.dll_c8c42624" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Configuration.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Console.dll_4cb32f5a" Guid="*">
+        <File Id="fil_System.Console.dll_4cb32f5a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Console.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Core.dll_26302664" Guid="*">
+        <File Id="fil_System.Core.dll_26302664" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Data.Common.dll_061634ce" Guid="*">
+        <File Id="fil_System.Data.Common.dll_061634ce" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Data.Common.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Data.DataSetExtensions.dll_268a6ec6" Guid="*">
+        <File Id="fil_System.Data.DataSetExtensions.dll_268a6ec6" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Data.DataSetExtensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Data.dll_5da7deb4" Guid="*">
+        <File Id="fil_System.Data.dll_5da7deb4" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Data.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Design.dll_b6a2a9a3" Guid="*">
+        <File Id="fil_System.Design.dll_b6a2a9a3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Design.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.Contracts.dll_f3dbbecf" Guid="*">
+        <File Id="fil_System.Diagnostics.Contracts.dll_f3dbbecf" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.Contracts.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.Debug.dll_2ee5e382" Guid="*">
+        <File Id="fil_System.Diagnostics.Debug.dll_2ee5e382" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.Debug.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.DiagnosticSource.dll_2da9076b" Guid="*">
+        <File Id="fil_System.Diagnostics.DiagnosticSource.dll_2da9076b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.DiagnosticSource.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.EventLog.dll_3de9c12b" Guid="*">
+        <File Id="fil_System.Diagnostics.EventLog.dll_3de9c12b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.EventLog.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.EventLog.Messages.dll_60b30e3f" Guid="*">
+        <File Id="fil_System.Diagnostics.EventLog.Messages.dll_60b30e3f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.EventLog.Messages.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.FileVersionInfo.dll_20db08dd" Guid="*">
+        <File Id="fil_System.Diagnostics.FileVersionInfo.dll_20db08dd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.FileVersionInfo.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.PerformanceCounter.dll_928419e8" Guid="*">
+        <File Id="fil_System.Diagnostics.PerformanceCounter.dll_928419e8" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.PerformanceCounter.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.Process.dll_a8c26c0a" Guid="*">
+        <File Id="fil_System.Diagnostics.Process.dll_a8c26c0a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.Process.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.StackTrace.dll_75e430e2" Guid="*">
+        <File Id="fil_System.Diagnostics.StackTrace.dll_75e430e2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.StackTrace.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.TextWriterTraceListener.dll_2bdd1782" Guid="*">
+        <File Id="fil_System.Diagnostics.TextWriterTraceListener.dll_2bdd1782" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.TextWriterTraceListener.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.Tools.dll_492f5e09" Guid="*">
+        <File Id="fil_System.Diagnostics.Tools.dll_492f5e09" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.Tools.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.TraceSource.dll_53fb49f2" Guid="*">
+        <File Id="fil_System.Diagnostics.TraceSource.dll_53fb49f2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.TraceSource.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Diagnostics.Tracing.dll_ab37bc9d" Guid="*">
+        <File Id="fil_System.Diagnostics.Tracing.dll_ab37bc9d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Diagnostics.Tracing.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.DirectoryServices.dll_9bcc952c" Guid="*">
+        <File Id="fil_System.DirectoryServices.dll_9bcc952c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.DirectoryServices.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.dll_6233293e" Guid="*">
+        <File Id="fil_System.dll_6233293e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Drawing.Common.dll_5b48b1dd" Guid="*">
+        <File Id="fil_System.Drawing.Common.dll_5b48b1dd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Drawing.Common.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Drawing.Design.dll_4b1ae90a" Guid="*">
+        <File Id="fil_System.Drawing.Design.dll_4b1ae90a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Drawing.Design.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Drawing.dll_7659bbb2" Guid="*">
+        <File Id="fil_System.Drawing.dll_7659bbb2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Drawing.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Drawing.Primitives.dll_f57a9a39" Guid="*">
+        <File Id="fil_System.Drawing.Primitives.dll_f57a9a39" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Drawing.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Dynamic.Runtime.dll_87e6cda1" Guid="*">
+        <File Id="fil_System.Dynamic.Runtime.dll_87e6cda1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Dynamic.Runtime.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Formats.Asn1.dll_e8562947" Guid="*">
+        <File Id="fil_System.Formats.Asn1.dll_e8562947" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Formats.Asn1.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Formats.Tar.dll_9a4c171e" Guid="*">
+        <File Id="fil_System.Formats.Tar.dll_9a4c171e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Formats.Tar.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Globalization.Calendars.dll_3d163733" Guid="*">
+        <File Id="fil_System.Globalization.Calendars.dll_3d163733" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Globalization.Calendars.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Globalization.dll_4ec0b346" Guid="*">
+        <File Id="fil_System.Globalization.dll_4ec0b346" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Globalization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Globalization.Extensions.dll_235b0962" Guid="*">
+        <File Id="fil_System.Globalization.Extensions.dll_235b0962" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Globalization.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Compression.Brotli.dll_3fa844d7" Guid="*">
+        <File Id="fil_System.IO.Compression.Brotli.dll_3fa844d7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Compression.Brotli.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Compression.dll_bfce4033" Guid="*">
+        <File Id="fil_System.IO.Compression.dll_bfce4033" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Compression.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Compression.FileSystem.dll_378ec86f" Guid="*">
+        <File Id="fil_System.IO.Compression.FileSystem.dll_378ec86f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Compression.FileSystem.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Compression.Native.dll_7ea38e88" Guid="*">
+        <File Id="fil_System.IO.Compression.Native.dll_7ea38e88" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Compression.Native.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Compression.ZipFile.dll_ea08eaeb" Guid="*">
+        <File Id="fil_System.IO.Compression.ZipFile.dll_ea08eaeb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Compression.ZipFile.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.dll_32deedc4" Guid="*">
+        <File Id="fil_System.IO.dll_32deedc4" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.FileSystem.AccessControl.dll_936f028c" Guid="*">
+        <File Id="fil_System.IO.FileSystem.AccessControl.dll_936f028c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.FileSystem.AccessControl.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.FileSystem.dll_08a338aa" Guid="*">
+        <File Id="fil_System.IO.FileSystem.dll_08a338aa" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.FileSystem.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.FileSystem.DriveInfo.dll_b020e0ef" Guid="*">
+        <File Id="fil_System.IO.FileSystem.DriveInfo.dll_b020e0ef" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.FileSystem.DriveInfo.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.FileSystem.Primitives.dll_2e8ce694" Guid="*">
+        <File Id="fil_System.IO.FileSystem.Primitives.dll_2e8ce694" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.FileSystem.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.FileSystem.Watcher.dll_b8df83eb" Guid="*">
+        <File Id="fil_System.IO.FileSystem.Watcher.dll_b8df83eb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.FileSystem.Watcher.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.IsolatedStorage.dll_742f6478" Guid="*">
+        <File Id="fil_System.IO.IsolatedStorage.dll_742f6478" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.IsolatedStorage.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.MemoryMappedFiles.dll_5f3e262b" Guid="*">
+        <File Id="fil_System.IO.MemoryMappedFiles.dll_5f3e262b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.MemoryMappedFiles.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Packaging.dll_7d05f236" Guid="*">
+        <File Id="fil_System.IO.Packaging.dll_7d05f236" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Packaging.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Pipelines.dll_1608cb07" Guid="*">
+        <File Id="fil_System.IO.Pipelines.dll_1608cb07" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Pipelines.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Pipes.AccessControl.dll_9ef9b7de" Guid="*">
+        <File Id="fil_System.IO.Pipes.AccessControl.dll_9ef9b7de" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Pipes.AccessControl.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.Pipes.dll_c22fef80" Guid="*">
+        <File Id="fil_System.IO.Pipes.dll_c22fef80" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.Pipes.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.IO.UnmanagedMemoryStream.dll_7701a8d3" Guid="*">
+        <File Id="fil_System.IO.UnmanagedMemoryStream.dll_7701a8d3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.IO.UnmanagedMemoryStream.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Linq.dll_46fab460" Guid="*">
+        <File Id="fil_System.Linq.dll_46fab460" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Linq.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Linq.Expressions.dll_826a628b" Guid="*">
+        <File Id="fil_System.Linq.Expressions.dll_826a628b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Linq.Expressions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Linq.Parallel.dll_f46f8d42" Guid="*">
+        <File Id="fil_System.Linq.Parallel.dll_f46f8d42" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Linq.Parallel.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Linq.Queryable.dll_034b1532" Guid="*">
+        <File Id="fil_System.Linq.Queryable.dll_034b1532" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Linq.Queryable.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Management.dll_8797d804" Guid="*">
+        <File Id="fil_System.Management.dll_8797d804" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Management.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Memory.dll_777f3785" Guid="*">
+        <File Id="fil_System.Memory.dll_777f3785" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Memory.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.dll_353a1f2b" Guid="*">
+        <File Id="fil_System.Net.dll_353a1f2b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Http.dll_f5474655" Guid="*">
+        <File Id="fil_System.Net.Http.dll_f5474655" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Http.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Http.Json.dll_0d602032" Guid="*">
+        <File Id="fil_System.Net.Http.Json.dll_0d602032" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Http.Json.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.HttpListener.dll_b3997680" Guid="*">
+        <File Id="fil_System.Net.HttpListener.dll_b3997680" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.HttpListener.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Mail.dll_cd9f7d40" Guid="*">
+        <File Id="fil_System.Net.Mail.dll_cd9f7d40" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Mail.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.NameResolution.dll_c34ba8bd" Guid="*">
+        <File Id="fil_System.Net.NameResolution.dll_c34ba8bd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.NameResolution.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.NetworkInformation.dll_34e0e0f9" Guid="*">
+        <File Id="fil_System.Net.NetworkInformation.dll_34e0e0f9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.NetworkInformation.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Ping.dll_de862f59" Guid="*">
+        <File Id="fil_System.Net.Ping.dll_de862f59" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Ping.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Primitives.dll_d225dedb" Guid="*">
+        <File Id="fil_System.Net.Primitives.dll_d225dedb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Quic.dll_3b83e9ad" Guid="*">
+        <File Id="fil_System.Net.Quic.dll_3b83e9ad" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Quic.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Requests.dll_8619deae" Guid="*">
+        <File Id="fil_System.Net.Requests.dll_8619deae" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Requests.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Security.dll_75993592" Guid="*">
+        <File Id="fil_System.Net.Security.dll_75993592" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Security.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.ServicePoint.dll_e899c23d" Guid="*">
+        <File Id="fil_System.Net.ServicePoint.dll_e899c23d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.ServicePoint.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.Sockets.dll_00b891b0" Guid="*">
+        <File Id="fil_System.Net.Sockets.dll_00b891b0" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.Sockets.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.WebClient.dll_62dafbdc" Guid="*">
+        <File Id="fil_System.Net.WebClient.dll_62dafbdc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.WebClient.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.WebHeaderCollection.dll_6e121b53" Guid="*">
+        <File Id="fil_System.Net.WebHeaderCollection.dll_6e121b53" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.WebHeaderCollection.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.WebProxy.dll_58d827be" Guid="*">
+        <File Id="fil_System.Net.WebProxy.dll_58d827be" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.WebProxy.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.WebSockets.Client.dll_6582959c" Guid="*">
+        <File Id="fil_System.Net.WebSockets.Client.dll_6582959c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.WebSockets.Client.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Net.WebSockets.dll_b8e37c23" Guid="*">
+        <File Id="fil_System.Net.WebSockets.dll_b8e37c23" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Net.WebSockets.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Numerics.dll_e3728ec7" Guid="*">
+        <File Id="fil_System.Numerics.dll_e3728ec7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Numerics.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Numerics.Vectors.dll_93fb3a32" Guid="*">
+        <File Id="fil_System.Numerics.Vectors.dll_93fb3a32" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Numerics.Vectors.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ObjectModel.dll_110d5c4c" Guid="*">
+        <File Id="fil_System.ObjectModel.dll_110d5c4c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ObjectModel.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Printing.dll_c4fb7dac" Guid="*">
+        <File Id="fil_System.Printing.dll_c4fb7dac" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Printing.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Private.CoreLib.dll_d5ffd8db" Guid="*">
+        <File Id="fil_System.Private.CoreLib.dll_d5ffd8db" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Private.CoreLib.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Private.DataContractSerialization.dll_3bdd069d" Guid="*">
+        <File Id="fil_System.Private.DataContractSerialization.dll_3bdd069d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Private.DataContractSerialization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Private.Uri.dll_e2d27cdd" Guid="*">
+        <File Id="fil_System.Private.Uri.dll_e2d27cdd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Private.Uri.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Private.Xml.dll_3f0cd01c" Guid="*">
+        <File Id="fil_System.Private.Xml.dll_3f0cd01c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Private.Xml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Private.Xml.Linq.dll_234c0711" Guid="*">
+        <File Id="fil_System.Private.Xml.Linq.dll_234c0711" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Private.Xml.Linq.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.DispatchProxy.dll_da8d1ada" Guid="*">
+        <File Id="fil_System.Reflection.DispatchProxy.dll_da8d1ada" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.DispatchProxy.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.dll_9e434336" Guid="*">
+        <File Id="fil_System.Reflection.dll_9e434336" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.Emit.dll_4bfa9dac" Guid="*">
+        <File Id="fil_System.Reflection.Emit.dll_4bfa9dac" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.Emit.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.Emit.ILGeneration.dll_3b049f1a" Guid="*">
+        <File Id="fil_System.Reflection.Emit.ILGeneration.dll_3b049f1a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.Emit.ILGeneration.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.Emit.Lightweight.dll_9fb00164" Guid="*">
+        <File Id="fil_System.Reflection.Emit.Lightweight.dll_9fb00164" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.Emit.Lightweight.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.Extensions.dll_be189566" Guid="*">
+        <File Id="fil_System.Reflection.Extensions.dll_be189566" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.Metadata.dll_45d7f331" Guid="*">
+        <File Id="fil_System.Reflection.Metadata.dll_45d7f331" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.Metadata.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.Primitives.dll_5fc2e9c7" Guid="*">
+        <File Id="fil_System.Reflection.Primitives.dll_5fc2e9c7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Reflection.TypeExtensions.dll_c6366ce2" Guid="*">
+        <File Id="fil_System.Reflection.TypeExtensions.dll_c6366ce2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Reflection.TypeExtensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Resources.Extensions.dll_0db6ada6" Guid="*">
+        <File Id="fil_System.Resources.Extensions.dll_0db6ada6" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Resources.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Resources.Reader.dll_db73f086" Guid="*">
+        <File Id="fil_System.Resources.Reader.dll_db73f086" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Resources.Reader.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Resources.ResourceManager.dll_a9881976" Guid="*">
+        <File Id="fil_System.Resources.ResourceManager.dll_a9881976" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Resources.ResourceManager.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Resources.Writer.dll_ae6a6786" Guid="*">
+        <File Id="fil_System.Resources.Writer.dll_ae6a6786" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Resources.Writer.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.CompilerServices.Unsafe.dll_e2838bca" Guid="*">
+        <File Id="fil_System.Runtime.CompilerServices.Unsafe.dll_e2838bca" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.CompilerServices.Unsafe.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.CompilerServices.VisualC.dll_79a11997" Guid="*">
+        <File Id="fil_System.Runtime.CompilerServices.VisualC.dll_79a11997" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.CompilerServices.VisualC.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.dll_2841bdcc" Guid="*">
+        <File Id="fil_System.Runtime.dll_2841bdcc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Extensions.dll_a6913a1e" Guid="*">
+        <File Id="fil_System.Runtime.Extensions.dll_a6913a1e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Handles.dll_5d45e337" Guid="*">
+        <File Id="fil_System.Runtime.Handles.dll_5d45e337" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Handles.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.InteropServices.dll_b1fcfd2e" Guid="*">
+        <File Id="fil_System.Runtime.InteropServices.dll_b1fcfd2e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.InteropServices.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.InteropServices.JavaScript.dll_8eceb64e" Guid="*">
+        <File Id="fil_System.Runtime.InteropServices.JavaScript.dll_8eceb64e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.InteropServices.JavaScript.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_ystem.Runtime.InteropServices.RuntimeInformation.dll_da092a56" Guid="*">
+        <File Id="fil_ystem.Runtime.InteropServices.RuntimeInformation.dll_da092a56" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.InteropServices.RuntimeInformation.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Intrinsics.dll_ab5cbf6a" Guid="*">
+        <File Id="fil_System.Runtime.Intrinsics.dll_ab5cbf6a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Intrinsics.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Loader.dll_4ac2f3d2" Guid="*">
+        <File Id="fil_System.Runtime.Loader.dll_4ac2f3d2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Loader.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Numerics.dll_9d16cce9" Guid="*">
+        <File Id="fil_System.Runtime.Numerics.dll_9d16cce9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Numerics.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Serialization.dll_830953e3" Guid="*">
+        <File Id="fil_System.Runtime.Serialization.dll_830953e3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Serialization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Serialization.Formatters.dll_b248c4b7" Guid="*">
+        <File Id="fil_System.Runtime.Serialization.Formatters.dll_b248c4b7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Serialization.Formatters.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Serialization.Json.dll_d40d77b3" Guid="*">
+        <File Id="fil_System.Runtime.Serialization.Json.dll_d40d77b3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Serialization.Json.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Serialization.Primitives.dll_5f25c7d2" Guid="*">
+        <File Id="fil_System.Runtime.Serialization.Primitives.dll_5f25c7d2" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Serialization.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Runtime.Serialization.Xml.dll_b79fb89b" Guid="*">
+        <File Id="fil_System.Runtime.Serialization.Xml.dll_b79fb89b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Runtime.Serialization.Xml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.AccessControl.dll_81aa6bd5" Guid="*">
+        <File Id="fil_System.Security.AccessControl.dll_81aa6bd5" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.AccessControl.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Claims.dll_acc54695" Guid="*">
+        <File Id="fil_System.Security.Claims.dll_acc54695" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Claims.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.Algorithms.dll_dcd159ea" Guid="*">
+        <File Id="fil_System.Security.Cryptography.Algorithms.dll_dcd159ea" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.Algorithms.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.Cng.dll_69685c84" Guid="*">
+        <File Id="fil_System.Security.Cryptography.Cng.dll_69685c84" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.Cng.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.Csp.dll_d79316b4" Guid="*">
+        <File Id="fil_System.Security.Cryptography.Csp.dll_d79316b4" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.Csp.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.dll_9ad58849" Guid="*">
+        <File Id="fil_System.Security.Cryptography.dll_9ad58849" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.Encoding.dll_961d6c15" Guid="*">
+        <File Id="fil_System.Security.Cryptography.Encoding.dll_961d6c15" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.Encoding.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.OpenSsl.dll_4335ed90" Guid="*">
+        <File Id="fil_System.Security.Cryptography.OpenSsl.dll_4335ed90" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.OpenSsl.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.Pkcs.dll_da03ea72" Guid="*">
+        <File Id="fil_System.Security.Cryptography.Pkcs.dll_da03ea72" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.Pkcs.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.Primitives.dll_3b62311f" Guid="*">
+        <File Id="fil_System.Security.Cryptography.Primitives.dll_3b62311f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.ProtectedData.dll_6abf0c83" Guid="*">
+        <File Id="fil_System.Security.Cryptography.ProtectedData.dll_6abf0c83" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.ProtectedData.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.X509Certificates.dll_282c7b50" Guid="*">
+        <File Id="fil_System.Security.Cryptography.X509Certificates.dll_282c7b50" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.X509Certificates.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Cryptography.Xml.dll_82213c2e" Guid="*">
+        <File Id="fil_System.Security.Cryptography.Xml.dll_82213c2e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Cryptography.Xml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.dll_4c66d29a" Guid="*">
+        <File Id="fil_System.Security.dll_4c66d29a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Permissions.dll_9c22c94d" Guid="*">
+        <File Id="fil_System.Security.Permissions.dll_9c22c94d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Permissions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Principal.dll_456a6463" Guid="*">
+        <File Id="fil_System.Security.Principal.dll_456a6463" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Principal.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.Principal.Windows.dll_2c8b045d" Guid="*">
+        <File Id="fil_System.Security.Principal.Windows.dll_2c8b045d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.Principal.Windows.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Security.SecureString.dll_b8edce13" Guid="*">
+        <File Id="fil_System.Security.SecureString.dll_b8edce13" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Security.SecureString.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ServiceModel.Web.dll_a826f90e" Guid="*">
+        <File Id="fil_System.ServiceModel.Web.dll_a826f90e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ServiceModel.Web.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ServiceProcess.dll_6fd0689d" Guid="*">
+        <File Id="fil_System.ServiceProcess.dll_6fd0689d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ServiceProcess.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ServiceProcess.ServiceController.dll_fd849a32" Guid="*">
+        <File Id="fil_System.ServiceProcess.ServiceController.dll_fd849a32" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ServiceProcess.ServiceController.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Text.Encoding.CodePages.dll_718103b9" Guid="*">
+        <File Id="fil_System.Text.Encoding.CodePages.dll_718103b9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Text.Encoding.CodePages.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Text.Encoding.dll_225c94f7" Guid="*">
+        <File Id="fil_System.Text.Encoding.dll_225c94f7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Text.Encoding.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Text.Encoding.Extensions.dll_598919f3" Guid="*">
+        <File Id="fil_System.Text.Encoding.Extensions.dll_598919f3" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Text.Encoding.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Text.Encodings.Web.dll_c6e13206" Guid="*">
+        <File Id="fil_System.Text.Encodings.Web.dll_c6e13206" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Text.Encodings.Web.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Text.Json.dll_9d580202" Guid="*">
+        <File Id="fil_System.Text.Json.dll_9d580202" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Text.Json.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Text.RegularExpressions.dll_1db26952" Guid="*">
+        <File Id="fil_System.Text.RegularExpressions.dll_1db26952" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Text.RegularExpressions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.AccessControl.dll_8425e53a" Guid="*">
+        <File Id="fil_System.Threading.AccessControl.dll_8425e53a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.AccessControl.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Channels.dll_300b9d34" Guid="*">
+        <File Id="fil_System.Threading.Channels.dll_300b9d34" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Channels.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.dll_2e00fd67" Guid="*">
+        <File Id="fil_System.Threading.dll_2e00fd67" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Overlapped.dll_03068c1e" Guid="*">
+        <File Id="fil_System.Threading.Overlapped.dll_03068c1e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Overlapped.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.RateLimiting.dll_6caa1d8d" Guid="*">
+        <File Id="fil_System.Threading.RateLimiting.dll_6caa1d8d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.RateLimiting.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Tasks.Dataflow.dll_85843705" Guid="*">
+        <File Id="fil_System.Threading.Tasks.Dataflow.dll_85843705" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Tasks.Dataflow.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Tasks.dll_2ba78ffa" Guid="*">
+        <File Id="fil_System.Threading.Tasks.dll_2ba78ffa" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Tasks.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Tasks.Extensions.dll_2722433c" Guid="*">
+        <File Id="fil_System.Threading.Tasks.Extensions.dll_2722433c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Tasks.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Tasks.Parallel.dll_cce85942" Guid="*">
+        <File Id="fil_System.Threading.Tasks.Parallel.dll_cce85942" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Tasks.Parallel.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Thread.dll_34a383a9" Guid="*">
+        <File Id="fil_System.Threading.Thread.dll_34a383a9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Thread.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.ThreadPool.dll_7cb6ad8f" Guid="*">
+        <File Id="fil_System.Threading.ThreadPool.dll_7cb6ad8f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.ThreadPool.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Threading.Timer.dll_065d9181" Guid="*">
+        <File Id="fil_System.Threading.Timer.dll_065d9181" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Threading.Timer.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Transactions.dll_6e6a039b" Guid="*">
+        <File Id="fil_System.Transactions.dll_6e6a039b" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Transactions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Transactions.Local.dll_8edc9a9f" Guid="*">
+        <File Id="fil_System.Transactions.Local.dll_8edc9a9f" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Transactions.Local.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.ValueTuple.dll_064ac5b6" Guid="*">
+        <File Id="fil_System.ValueTuple.dll_064ac5b6" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.ValueTuple.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Web.dll_ac35a2df" Guid="*">
+        <File Id="fil_System.Web.dll_ac35a2df" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Web.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Web.HttpUtility.dll_318b4a32" Guid="*">
+        <File Id="fil_System.Web.HttpUtility.dll_318b4a32" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Web.HttpUtility.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Controls.Ribbon.dll_94ecc279" Guid="*">
+        <File Id="fil_System.Windows.Controls.Ribbon.dll_94ecc279" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Controls.Ribbon.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.dll_1f0cdf4c" Guid="*">
+        <File Id="fil_System.Windows.dll_1f0cdf4c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Extensions.dll_ba47bc0d" Guid="*">
+        <File Id="fil_System.Windows.Extensions.dll_ba47bc0d" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Extensions.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Forms.Design.dll_051e5177" Guid="*">
+        <File Id="fil_System.Windows.Forms.Design.dll_051e5177" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Forms.Design.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Forms.Design.Editors.dll_46fa4522" Guid="*">
+        <File Id="fil_System.Windows.Forms.Design.Editors.dll_46fa4522" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Forms.Design.Editors.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Forms.dll_696ffecc" Guid="*">
+        <File Id="fil_System.Windows.Forms.dll_696ffecc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Forms.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Forms.Primitives.dll_64d765b5" Guid="*">
+        <File Id="fil_System.Windows.Forms.Primitives.dll_64d765b5" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Forms.Primitives.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Input.Manipulations.dll_b60e1d6e" Guid="*">
+        <File Id="fil_System.Windows.Input.Manipulations.dll_b60e1d6e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Input.Manipulations.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Windows.Presentation.dll_059c24dc" Guid="*">
+        <File Id="fil_System.Windows.Presentation.dll_059c24dc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Windows.Presentation.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xaml.dll_36c17f7e" Guid="*">
+        <File Id="fil_System.Xaml.dll_36c17f7e" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xaml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.dll_f1c3e47c" Guid="*">
+        <File Id="fil_System.Xml.dll_f1c3e47c" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.Linq.dll_6f0e0d75" Guid="*">
+        <File Id="fil_System.Xml.Linq.dll_6f0e0d75" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.Linq.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.ReaderWriter.dll_17504da7" Guid="*">
+        <File Id="fil_System.Xml.ReaderWriter.dll_17504da7" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.ReaderWriter.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.Serialization.dll_c6198a74" Guid="*">
+        <File Id="fil_System.Xml.Serialization.dll_c6198a74" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.Serialization.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.XDocument.dll_519bd371" Guid="*">
+        <File Id="fil_System.Xml.XDocument.dll_519bd371" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.XDocument.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.XmlDocument.dll_97d2cf3a" Guid="*">
+        <File Id="fil_System.Xml.XmlDocument.dll_97d2cf3a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.XmlDocument.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.XmlSerializer.dll_0d9a00a9" Guid="*">
+        <File Id="fil_System.Xml.XmlSerializer.dll_0d9a00a9" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.XmlSerializer.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.XPath.dll_cc2e50b1" Guid="*">
+        <File Id="fil_System.Xml.XPath.dll_cc2e50b1" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.XPath.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_System.Xml.XPath.XDocument.dll_2c6e07ed" Guid="*">
+        <File Id="fil_System.Xml.XPath.XDocument.dll_2c6e07ed" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\System.Xml.XPath.XDocument.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_UIAutomationClient.dll_976394cd" Guid="*">
+        <File Id="fil_UIAutomationClient.dll_976394cd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\UIAutomationClient.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_UIAutomationClientSideProviders.dll_760ac5eb" Guid="*">
+        <File Id="fil_UIAutomationClientSideProviders.dll_760ac5eb" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\UIAutomationClientSideProviders.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_UIAutomationProvider.dll_3b3ab527" Guid="*">
+        <File Id="fil_UIAutomationProvider.dll_3b3ab527" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\UIAutomationProvider.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_UIAutomationTypes.dll_e229e074" Guid="*">
+        <File Id="fil_UIAutomationTypes.dll_e229e074" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\UIAutomationTypes.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_uninstall_service.ps1_e07353fd" Guid="*">
+        <File Id="fil_uninstall_service.ps1_e07353fd" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\uninstall-service.ps1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_unregister_ui_startup.ps1_3513ea2a" Guid="*">
+        <File Id="fil_unregister_ui_startup.ps1_3513ea2a" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\unregister-ui-startup.ps1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_vcruntime140_cor3.dll_704e7014" Guid="*">
+        <File Id="fil_vcruntime140_cor3.dll_704e7014" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\vcruntime140_cor3.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_web.config_7ae1d6da" Guid="*">
+        <File Id="fil_web.config_7ae1d6da" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\web.config" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_WindowsBase.dll_848e3833" Guid="*">
+        <File Id="fil_WindowsBase.dll_848e3833" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\WindowsBase.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_WindowsFormsIntegration.dll_3da9a5bc" Guid="*">
+        <File Id="fil_WindowsFormsIntegration.dll_3da9a5bc" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\WindowsFormsIntegration.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_WinRT.Runtime.dll_bd5a5c04" Guid="*">
+        <File Id="fil_WinRT.Runtime.dll_bd5a5c04" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\WinRT.Runtime.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_wpfgfx_cor3.dll_b5acbf26" Guid="*">
+        <File Id="fil_wpfgfx_cor3.dll_b5acbf26" Source="C:\Users\SONTAN\project\agent-sot\release\2026.03.12.0909\bundle\wpfgfx_cor3.dll" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+  </Fragment>
+  <Fragment>
+    <ComponentGroup Id="GeneratedPayloadFiles">
+      <ComponentRef Id="cmp_Accessibility.dll_a722cb71" />
+      <ComponentRef Id="cmp_appsettings.Development.json_2e717f62" />
+      <ComponentRef Id="cmp_appsettings.json_d3ceffcf" />
+      <ComponentRef Id="cmp_aspnetcorev2_inprocess.dll_57c8a98d" />
+      <ComponentRef Id="cmp_clretwrc.dll_49e2267f" />
+      <ComponentRef Id="cmp_clrgc.dll_d3ba62f8" />
+      <ComponentRef Id="cmp_clrjit.dll_5434fa05" />
+      <ComponentRef Id="cmp_configure_service_recovery.ps1_50153fd6" />
+      <ComponentRef Id="cmp_coreclr.dll_21167760" />
+      <ComponentRef Id="cmp_createdump.exe_fc3d6c97" />
+      <ComponentRef Id="cmp_D3DCompiler_47_cor3.dll_6969e309" />
+      <ComponentRef Id="cmp_DirectWriteForwarder.dll_c3dd493b" />
+      <ComponentRef Id="cmp_e_sqlite3.dll_bd8721bb" />
+      <ComponentRef Id="cmp_hostfxr.dll_09b5cec0" />
+      <ComponentRef Id="cmp_hostpolicy.dll_a177d83f" />
+      <ComponentRef Id="cmp_install_service.ps1_ec7999fe" />
+      <ComponentRef Id="cmp_logo_sot_vdi.png_24f96f92" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Antiforgery.dll_ed1edd60" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authentication.Abstractions.dll_4034dc8d" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authentication.BearerToken.dll_7e60ecb2" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authentication.Cookies.dll_3905313f" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authentication.Core.dll_ffdf8dff" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authentication.dll_54bc36d1" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authentication.OAuth.dll_b4b25239" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authorization.dll_267e21ba" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Authorization.Policy.dll_3d72d202" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Components.Authorization.dll_eabfd7cf" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Components.dll_1fc4ee7b" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Components.Endpoints.dll_7b808e69" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Components.Forms.dll_4f5feaaf" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Components.Server.dll_51cca451" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Components.Web.dll_b7616021" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Connections.Abstractions.dll_574f9304" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.CookiePolicy.dll_9138b51e" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Cors.dll_581c7297" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Cryptography.Internal.dll_218ba131" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Cryptography.KeyDerivation.dll_c60c21c1" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.DataProtection.Abstractions.dll_77950ef1" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.DataProtection.dll_190df86f" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.DataProtection.Extensions.dll_cc08d58f" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Diagnostics.Abstractions.dll_a4b2b6e4" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Diagnostics.dll_748eddc2" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Diagnostics.HealthChecks.dll_a0443582" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.dll_746633fa" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.HostFiltering.dll_b24a4b2f" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Hosting.Abstractions.dll_9fe9b37f" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Hosting.dll_05f8306a" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Hosting.Server.Abstractions.dll_155ab0a3" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Html.Abstractions.dll_18e14342" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Http.Abstractions.dll_903ac8b5" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Http.Connections.Common.dll_9c4603c2" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Http.Connections.dll_195db163" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Http.dll_56a7e733" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Http.Extensions.dll_c9730609" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Http.Features.dll_308ca52d" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Http.Results.dll_c427fc4d" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.HttpLogging.dll_63bdc6a0" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.HttpOverrides.dll_a7f2d33b" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.HttpsPolicy.dll_b96ecbd7" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Identity.dll_d79dc018" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Localization.dll_31f49887" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Localization.Routing.dll_88b8a565" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Metadata.dll_b42183bf" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.Abstractions.dll_8f93877c" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.ApiExplorer.dll_e7296b93" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.Core.dll_99ace564" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.Cors.dll_d268f406" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.DataAnnotations.dll_9458973f" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.dll_84d6c906" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.Formatters.Json.dll_e17a0d02" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.Formatters.Xml.dll_a9cf3115" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.Localization.dll_14676bbe" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.Razor.dll_ec480b8a" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.RazorPages.dll_ef31c0d3" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.TagHelpers.dll_b33e85c9" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Mvc.ViewFeatures.dll_65ad7777" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.OutputCaching.dll_91c82467" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.RateLimiting.dll_eae658ec" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Razor.dll_006b39d2" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Razor.Runtime.dll_abaa91c7" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.RequestDecompression.dll_44bce8d9" />
+      <ComponentRef Id="cmp_icrosoft.AspNetCore.ResponseCaching.Abstractions.dll_b32ea062" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.ResponseCaching.dll_bbaf0abd" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.ResponseCompression.dll_d0af7823" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Rewrite.dll_e263c0e9" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Routing.Abstractions.dll_1fa48e66" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Routing.dll_076d1157" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Server.HttpSys.dll_09814f3c" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Server.IIS.dll_b478fcd2" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Server.IISIntegration.dll_8f348841" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Server.Kestrel.Core.dll_659a83fa" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Server.Kestrel.dll_264bfe86" />
+      <ComponentRef Id="cmp_t.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll_cc16ca79" />
+      <ComponentRef Id="cmp_crosoft.AspNetCore.Server.Kestrel.Transport.Quic.dll_7299c402" />
+      <ComponentRef Id="cmp_soft.AspNetCore.Server.Kestrel.Transport.Sockets.dll_2f6e67e8" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.Session.dll_9622b201" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.SignalR.Common.dll_cc8811c1" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.SignalR.Core.dll_65cc7929" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.SignalR.dll_26d24b06" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.SignalR.Protocols.Json.dll_258ff79e" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.StaticFiles.dll_ea22fc7e" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.WebSockets.dll_3b7cfe5f" />
+      <ComponentRef Id="cmp_Microsoft.AspNetCore.WebUtilities.dll_d327da38" />
+      <ComponentRef Id="cmp_Microsoft.CSharp.dll_27555128" />
+      <ComponentRef Id="cmp_Microsoft.Data.Sqlite.dll_33256abc" />
+      <ComponentRef Id="cmp_Microsoft.DiaSymReader.Native.amd64.dll_ac3fd9ef" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Caching.Abstractions.dll_1d376cbb" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Caching.Memory.dll_3a2abe19" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.Abstractions.dll_4bb6bd1a" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.Binder.dll_8b0f92da" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.CommandLine.dll_f96908ca" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.dll_71ef331f" />
+      <ComponentRef Id="cmp_ft.Extensions.Configuration.EnvironmentVariables.dll_be8713bb" />
+      <ComponentRef Id="cmp_icrosoft.Extensions.Configuration.FileExtensions.dll_898748cc" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.Ini.dll_5065a410" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.Json.dll_b2d67b68" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.KeyPerFile.dll_f1551049" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.UserSecrets.dll_6a931da4" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Configuration.Xml.dll_4c9c2247" />
+      <ComponentRef Id="cmp_soft.Extensions.DependencyInjection.Abstractions.dll_5a0a4789" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.DependencyInjection.dll_a92ac208" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.DependencyModel.dll_e82fa56f" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Diagnostics.Abstractions.dll_df02cc9c" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Diagnostics.dll_f351fcd5" />
+      <ComponentRef Id="cmp_Extensions.Diagnostics.HealthChecks.Abstractions.dll_67f00e15" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Diagnostics.HealthChecks.dll_22e49415" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Features.dll_d382f9f9" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.FileProviders.Abstractions.dll_947c981f" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.FileProviders.Composite.dll_62eb876c" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.FileProviders.Embedded.dll_a5a04e64" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.FileProviders.Physical.dll_1e673d79" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.FileSystemGlobbing.dll_db976c78" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Hosting.Abstractions.dll_57f0e688" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Hosting.dll_081701ba" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Hosting.WindowsServices.dll_cbf25473" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Http.dll_35eb2b78" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Identity.Core.dll_f79e90e8" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Identity.Stores.dll_0ac99e77" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Localization.Abstractions.dll_46be6535" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Localization.dll_b0539043" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.Abstractions.dll_3b406b2e" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.Configuration.dll_5fcf3a75" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.Console.dll_fd7acfef" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.Debug.dll_6a22afea" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.dll_3d6ebe2f" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.EventLog.dll_f642dcb2" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.EventSource.dll_7f1bbebe" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Logging.TraceSource.dll_64785cf1" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.ObjectPool.dll_75b531cd" />
+      <ComponentRef Id="cmp_osoft.Extensions.Options.ConfigurationExtensions.dll_0bb0f4c8" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Options.DataAnnotations.dll_27bbdd13" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Options.dll_ec469090" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.Primitives.dll_8171a4fa" />
+      <ComponentRef Id="cmp_Microsoft.Extensions.WebEncoders.dll_891f0ed0" />
+      <ComponentRef Id="cmp_Microsoft.JSInterop.dll_e57ba408" />
+      <ComponentRef Id="cmp_Microsoft.Net.Http.Headers.dll_568f0cbb" />
+      <ComponentRef Id="cmp_Microsoft.VisualBasic.Core.dll_e479bc07" />
+      <ComponentRef Id="cmp_Microsoft.VisualBasic.dll_187de234" />
+      <ComponentRef Id="cmp_Microsoft.VisualBasic.Forms.dll_876b54a1" />
+      <ComponentRef Id="cmp_Microsoft.Win32.Primitives.dll_bc4dfabc" />
+      <ComponentRef Id="cmp_Microsoft.Win32.Registry.AccessControl.dll_a573adca" />
+      <ComponentRef Id="cmp_Microsoft.Win32.Registry.dll_2353e68b" />
+      <ComponentRef Id="cmp_Microsoft.Win32.SystemEvents.dll_41f29b54" />
+      <ComponentRef Id="cmp_Microsoft.Windows.SDK.NET.dll_e9ce60b4" />
+      <ComponentRef Id="cmp_mscordaccore.dll_8c66df24" />
+      <ComponentRef Id="cmp_mscordaccore_amd64_amd64_8.0.2426.7010.dll_b1efa499" />
+      <ComponentRef Id="cmp_mscordbi.dll_bc5f2af8" />
+      <ComponentRef Id="cmp_mscorlib.dll_137265d3" />
+      <ComponentRef Id="cmp_mscorrc.dll_40c15684" />
+      <ComponentRef Id="cmp_msquic.dll_0bd7b8e8" />
+      <ComponentRef Id="cmp_netstandard.dll_a98b9c02" />
+      <ComponentRef Id="cmp_PenImc_cor3.dll_3823248a" />
+      <ComponentRef Id="cmp_PresentationCore.dll_82929269" />
+      <ComponentRef Id="cmp_PresentationFramework_SystemCore.dll_7f31bc4e" />
+      <ComponentRef Id="cmp_PresentationFramework_SystemData.dll_c6f5b25a" />
+      <ComponentRef Id="cmp_PresentationFramework_SystemDrawing.dll_80de09ed" />
+      <ComponentRef Id="cmp_PresentationFramework_SystemXml.dll_3655e279" />
+      <ComponentRef Id="cmp_PresentationFramework_SystemXmlLinq.dll_9ea09d18" />
+      <ComponentRef Id="cmp_PresentationFramework.Aero.dll_1c1e135c" />
+      <ComponentRef Id="cmp_PresentationFramework.Aero2.dll_9abab7ff" />
+      <ComponentRef Id="cmp_PresentationFramework.AeroLite.dll_83cf7f0a" />
+      <ComponentRef Id="cmp_PresentationFramework.Classic.dll_31ac6163" />
+      <ComponentRef Id="cmp_PresentationFramework.dll_d7aa2eed" />
+      <ComponentRef Id="cmp_PresentationFramework.Luna.dll_93428763" />
+      <ComponentRef Id="cmp_PresentationFramework.Royale.dll_f42b1b86" />
+      <ComponentRef Id="cmp_PresentationNative_cor3.dll_f2642502" />
+      <ComponentRef Id="cmp_PresentationUI.dll_ee06d1ef" />
+      <ComponentRef Id="cmp_ReachFramework.dll_038bd250" />
+      <ComponentRef Id="cmp_register_ui_startup.ps1_0d8a6794" />
+      <ComponentRef Id="cmp_Serilog.AspNetCore.dll_747eec2b" />
+      <ComponentRef Id="cmp_Serilog.dll_b83bbd21" />
+      <ComponentRef Id="cmp_Serilog.Extensions.Hosting.dll_cbf691f4" />
+      <ComponentRef Id="cmp_Serilog.Extensions.Logging.dll_57775dcb" />
+      <ComponentRef Id="cmp_Serilog.Formatting.Compact.dll_b5aed8d7" />
+      <ComponentRef Id="cmp_Serilog.Settings.Configuration.dll_7a470838" />
+      <ComponentRef Id="cmp_Serilog.Sinks.Console.dll_e99ee78a" />
+      <ComponentRef Id="cmp_Serilog.Sinks.Debug.dll_486dae46" />
+      <ComponentRef Id="cmp_Serilog.Sinks.File.dll_92a085da" />
+      <ComponentRef Id="cmp_SOTExam.Agent.Service.deps.json_aa5d0edb" />
+      <ComponentRef Id="cmp_SOTExam.Agent.Service.dll_f5e80aae" />
+      <ComponentRef Id="cmp_SOTExam.Agent.Service.pdb_c3a31b75" />
+      <ComponentRef Id="cmp_SOTExam.Agent.Service.runtimeconfig.json_ec3df1af" />
+      <ComponentRef Id="cmp_SOTExam.Agent.Service.staticwebassets.endpoints.json_f2b1e8b9" />
+      <ComponentRef Id="cmp_SOTExam.Agent.UI.deps.json_2100b47a" />
+      <ComponentRef Id="cmp_SOTExam.Agent.UI.dll_1e9976c2" />
+      <ComponentRef Id="cmp_SOTExam.Agent.UI.pdb_77baa012" />
+      <ComponentRef Id="cmp_SOTExam.Agent.UI.runtimeconfig.json_38ac40e8" />
+      <ComponentRef Id="cmp_sot_vdi.png_60af1089" />
+      <ComponentRef Id="cmp_SQLitePCLRaw.batteries_v2.dll_d6f8457c" />
+      <ComponentRef Id="cmp_SQLitePCLRaw.core.dll_56bab8c5" />
+      <ComponentRef Id="cmp_SQLitePCLRaw.provider.e_sqlite3.dll_bdfa2f79" />
+      <ComponentRef Id="cmp_System.AppContext.dll_b02f3d94" />
+      <ComponentRef Id="cmp_System.Buffers.dll_9f6277c7" />
+      <ComponentRef Id="cmp_System.CodeDom.dll_2b0a9e16" />
+      <ComponentRef Id="cmp_System.Collections.Concurrent.dll_1c7750ff" />
+      <ComponentRef Id="cmp_System.Collections.dll_4db77f36" />
+      <ComponentRef Id="cmp_System.Collections.Immutable.dll_fcf15524" />
+      <ComponentRef Id="cmp_System.Collections.NonGeneric.dll_bd7952c2" />
+      <ComponentRef Id="cmp_System.Collections.Specialized.dll_c3477efc" />
+      <ComponentRef Id="cmp_System.ComponentModel.Annotations.dll_47ef5eee" />
+      <ComponentRef Id="cmp_System.ComponentModel.DataAnnotations.dll_60a73e5e" />
+      <ComponentRef Id="cmp_System.ComponentModel.dll_2b229f72" />
+      <ComponentRef Id="cmp_System.ComponentModel.EventBasedAsync.dll_fd10d134" />
+      <ComponentRef Id="cmp_System.ComponentModel.Primitives.dll_d585bc37" />
+      <ComponentRef Id="cmp_System.ComponentModel.TypeConverter.dll_915da2f1" />
+      <ComponentRef Id="cmp_System.Configuration.ConfigurationManager.dll_82079eef" />
+      <ComponentRef Id="cmp_System.Configuration.dll_c8c42624" />
+      <ComponentRef Id="cmp_System.Console.dll_4cb32f5a" />
+      <ComponentRef Id="cmp_System.Core.dll_26302664" />
+      <ComponentRef Id="cmp_System.Data.Common.dll_061634ce" />
+      <ComponentRef Id="cmp_System.Data.DataSetExtensions.dll_268a6ec6" />
+      <ComponentRef Id="cmp_System.Data.dll_5da7deb4" />
+      <ComponentRef Id="cmp_System.Design.dll_b6a2a9a3" />
+      <ComponentRef Id="cmp_System.Diagnostics.Contracts.dll_f3dbbecf" />
+      <ComponentRef Id="cmp_System.Diagnostics.Debug.dll_2ee5e382" />
+      <ComponentRef Id="cmp_System.Diagnostics.DiagnosticSource.dll_2da9076b" />
+      <ComponentRef Id="cmp_System.Diagnostics.EventLog.dll_3de9c12b" />
+      <ComponentRef Id="cmp_System.Diagnostics.EventLog.Messages.dll_60b30e3f" />
+      <ComponentRef Id="cmp_System.Diagnostics.FileVersionInfo.dll_20db08dd" />
+      <ComponentRef Id="cmp_System.Diagnostics.PerformanceCounter.dll_928419e8" />
+      <ComponentRef Id="cmp_System.Diagnostics.Process.dll_a8c26c0a" />
+      <ComponentRef Id="cmp_System.Diagnostics.StackTrace.dll_75e430e2" />
+      <ComponentRef Id="cmp_System.Diagnostics.TextWriterTraceListener.dll_2bdd1782" />
+      <ComponentRef Id="cmp_System.Diagnostics.Tools.dll_492f5e09" />
+      <ComponentRef Id="cmp_System.Diagnostics.TraceSource.dll_53fb49f2" />
+      <ComponentRef Id="cmp_System.Diagnostics.Tracing.dll_ab37bc9d" />
+      <ComponentRef Id="cmp_System.DirectoryServices.dll_9bcc952c" />
+      <ComponentRef Id="cmp_System.dll_6233293e" />
+      <ComponentRef Id="cmp_System.Drawing.Common.dll_5b48b1dd" />
+      <ComponentRef Id="cmp_System.Drawing.Design.dll_4b1ae90a" />
+      <ComponentRef Id="cmp_System.Drawing.dll_7659bbb2" />
+      <ComponentRef Id="cmp_System.Drawing.Primitives.dll_f57a9a39" />
+      <ComponentRef Id="cmp_System.Dynamic.Runtime.dll_87e6cda1" />
+      <ComponentRef Id="cmp_System.Formats.Asn1.dll_e8562947" />
+      <ComponentRef Id="cmp_System.Formats.Tar.dll_9a4c171e" />
+      <ComponentRef Id="cmp_System.Globalization.Calendars.dll_3d163733" />
+      <ComponentRef Id="cmp_System.Globalization.dll_4ec0b346" />
+      <ComponentRef Id="cmp_System.Globalization.Extensions.dll_235b0962" />
+      <ComponentRef Id="cmp_System.IO.Compression.Brotli.dll_3fa844d7" />
+      <ComponentRef Id="cmp_System.IO.Compression.dll_bfce4033" />
+      <ComponentRef Id="cmp_System.IO.Compression.FileSystem.dll_378ec86f" />
+      <ComponentRef Id="cmp_System.IO.Compression.Native.dll_7ea38e88" />
+      <ComponentRef Id="cmp_System.IO.Compression.ZipFile.dll_ea08eaeb" />
+      <ComponentRef Id="cmp_System.IO.dll_32deedc4" />
+      <ComponentRef Id="cmp_System.IO.FileSystem.AccessControl.dll_936f028c" />
+      <ComponentRef Id="cmp_System.IO.FileSystem.dll_08a338aa" />
+      <ComponentRef Id="cmp_System.IO.FileSystem.DriveInfo.dll_b020e0ef" />
+      <ComponentRef Id="cmp_System.IO.FileSystem.Primitives.dll_2e8ce694" />
+      <ComponentRef Id="cmp_System.IO.FileSystem.Watcher.dll_b8df83eb" />
+      <ComponentRef Id="cmp_System.IO.IsolatedStorage.dll_742f6478" />
+      <ComponentRef Id="cmp_System.IO.MemoryMappedFiles.dll_5f3e262b" />
+      <ComponentRef Id="cmp_System.IO.Packaging.dll_7d05f236" />
+      <ComponentRef Id="cmp_System.IO.Pipelines.dll_1608cb07" />
+      <ComponentRef Id="cmp_System.IO.Pipes.AccessControl.dll_9ef9b7de" />
+      <ComponentRef Id="cmp_System.IO.Pipes.dll_c22fef80" />
+      <ComponentRef Id="cmp_System.IO.UnmanagedMemoryStream.dll_7701a8d3" />
+      <ComponentRef Id="cmp_System.Linq.dll_46fab460" />
+      <ComponentRef Id="cmp_System.Linq.Expressions.dll_826a628b" />
+      <ComponentRef Id="cmp_System.Linq.Parallel.dll_f46f8d42" />
+      <ComponentRef Id="cmp_System.Linq.Queryable.dll_034b1532" />
+      <ComponentRef Id="cmp_System.Management.dll_8797d804" />
+      <ComponentRef Id="cmp_System.Memory.dll_777f3785" />
+      <ComponentRef Id="cmp_System.Net.dll_353a1f2b" />
+      <ComponentRef Id="cmp_System.Net.Http.dll_f5474655" />
+      <ComponentRef Id="cmp_System.Net.Http.Json.dll_0d602032" />
+      <ComponentRef Id="cmp_System.Net.HttpListener.dll_b3997680" />
+      <ComponentRef Id="cmp_System.Net.Mail.dll_cd9f7d40" />
+      <ComponentRef Id="cmp_System.Net.NameResolution.dll_c34ba8bd" />
+      <ComponentRef Id="cmp_System.Net.NetworkInformation.dll_34e0e0f9" />
+      <ComponentRef Id="cmp_System.Net.Ping.dll_de862f59" />
+      <ComponentRef Id="cmp_System.Net.Primitives.dll_d225dedb" />
+      <ComponentRef Id="cmp_System.Net.Quic.dll_3b83e9ad" />
+      <ComponentRef Id="cmp_System.Net.Requests.dll_8619deae" />
+      <ComponentRef Id="cmp_System.Net.Security.dll_75993592" />
+      <ComponentRef Id="cmp_System.Net.ServicePoint.dll_e899c23d" />
+      <ComponentRef Id="cmp_System.Net.Sockets.dll_00b891b0" />
+      <ComponentRef Id="cmp_System.Net.WebClient.dll_62dafbdc" />
+      <ComponentRef Id="cmp_System.Net.WebHeaderCollection.dll_6e121b53" />
+      <ComponentRef Id="cmp_System.Net.WebProxy.dll_58d827be" />
+      <ComponentRef Id="cmp_System.Net.WebSockets.Client.dll_6582959c" />
+      <ComponentRef Id="cmp_System.Net.WebSockets.dll_b8e37c23" />
+      <ComponentRef Id="cmp_System.Numerics.dll_e3728ec7" />
+      <ComponentRef Id="cmp_System.Numerics.Vectors.dll_93fb3a32" />
+      <ComponentRef Id="cmp_System.ObjectModel.dll_110d5c4c" />
+      <ComponentRef Id="cmp_System.Printing.dll_c4fb7dac" />
+      <ComponentRef Id="cmp_System.Private.CoreLib.dll_d5ffd8db" />
+      <ComponentRef Id="cmp_System.Private.DataContractSerialization.dll_3bdd069d" />
+      <ComponentRef Id="cmp_System.Private.Uri.dll_e2d27cdd" />
+      <ComponentRef Id="cmp_System.Private.Xml.dll_3f0cd01c" />
+      <ComponentRef Id="cmp_System.Private.Xml.Linq.dll_234c0711" />
+      <ComponentRef Id="cmp_System.Reflection.DispatchProxy.dll_da8d1ada" />
+      <ComponentRef Id="cmp_System.Reflection.dll_9e434336" />
+      <ComponentRef Id="cmp_System.Reflection.Emit.dll_4bfa9dac" />
+      <ComponentRef Id="cmp_System.Reflection.Emit.ILGeneration.dll_3b049f1a" />
+      <ComponentRef Id="cmp_System.Reflection.Emit.Lightweight.dll_9fb00164" />
+      <ComponentRef Id="cmp_System.Reflection.Extensions.dll_be189566" />
+      <ComponentRef Id="cmp_System.Reflection.Metadata.dll_45d7f331" />
+      <ComponentRef Id="cmp_System.Reflection.Primitives.dll_5fc2e9c7" />
+      <ComponentRef Id="cmp_System.Reflection.TypeExtensions.dll_c6366ce2" />
+      <ComponentRef Id="cmp_System.Resources.Extensions.dll_0db6ada6" />
+      <ComponentRef Id="cmp_System.Resources.Reader.dll_db73f086" />
+      <ComponentRef Id="cmp_System.Resources.ResourceManager.dll_a9881976" />
+      <ComponentRef Id="cmp_System.Resources.Writer.dll_ae6a6786" />
+      <ComponentRef Id="cmp_System.Runtime.CompilerServices.Unsafe.dll_e2838bca" />
+      <ComponentRef Id="cmp_System.Runtime.CompilerServices.VisualC.dll_79a11997" />
+      <ComponentRef Id="cmp_System.Runtime.dll_2841bdcc" />
+      <ComponentRef Id="cmp_System.Runtime.Extensions.dll_a6913a1e" />
+      <ComponentRef Id="cmp_System.Runtime.Handles.dll_5d45e337" />
+      <ComponentRef Id="cmp_System.Runtime.InteropServices.dll_b1fcfd2e" />
+      <ComponentRef Id="cmp_System.Runtime.InteropServices.JavaScript.dll_8eceb64e" />
+      <ComponentRef Id="cmp_ystem.Runtime.InteropServices.RuntimeInformation.dll_da092a56" />
+      <ComponentRef Id="cmp_System.Runtime.Intrinsics.dll_ab5cbf6a" />
+      <ComponentRef Id="cmp_System.Runtime.Loader.dll_4ac2f3d2" />
+      <ComponentRef Id="cmp_System.Runtime.Numerics.dll_9d16cce9" />
+      <ComponentRef Id="cmp_System.Runtime.Serialization.dll_830953e3" />
+      <ComponentRef Id="cmp_System.Runtime.Serialization.Formatters.dll_b248c4b7" />
+      <ComponentRef Id="cmp_System.Runtime.Serialization.Json.dll_d40d77b3" />
+      <ComponentRef Id="cmp_System.Runtime.Serialization.Primitives.dll_5f25c7d2" />
+      <ComponentRef Id="cmp_System.Runtime.Serialization.Xml.dll_b79fb89b" />
+      <ComponentRef Id="cmp_System.Security.AccessControl.dll_81aa6bd5" />
+      <ComponentRef Id="cmp_System.Security.Claims.dll_acc54695" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.Algorithms.dll_dcd159ea" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.Cng.dll_69685c84" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.Csp.dll_d79316b4" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.dll_9ad58849" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.Encoding.dll_961d6c15" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.OpenSsl.dll_4335ed90" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.Pkcs.dll_da03ea72" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.Primitives.dll_3b62311f" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.ProtectedData.dll_6abf0c83" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.X509Certificates.dll_282c7b50" />
+      <ComponentRef Id="cmp_System.Security.Cryptography.Xml.dll_82213c2e" />
+      <ComponentRef Id="cmp_System.Security.dll_4c66d29a" />
+      <ComponentRef Id="cmp_System.Security.Permissions.dll_9c22c94d" />
+      <ComponentRef Id="cmp_System.Security.Principal.dll_456a6463" />
+      <ComponentRef Id="cmp_System.Security.Principal.Windows.dll_2c8b045d" />
+      <ComponentRef Id="cmp_System.Security.SecureString.dll_b8edce13" />
+      <ComponentRef Id="cmp_System.ServiceModel.Web.dll_a826f90e" />
+      <ComponentRef Id="cmp_System.ServiceProcess.dll_6fd0689d" />
+      <ComponentRef Id="cmp_System.ServiceProcess.ServiceController.dll_fd849a32" />
+      <ComponentRef Id="cmp_System.Text.Encoding.CodePages.dll_718103b9" />
+      <ComponentRef Id="cmp_System.Text.Encoding.dll_225c94f7" />
+      <ComponentRef Id="cmp_System.Text.Encoding.Extensions.dll_598919f3" />
+      <ComponentRef Id="cmp_System.Text.Encodings.Web.dll_c6e13206" />
+      <ComponentRef Id="cmp_System.Text.Json.dll_9d580202" />
+      <ComponentRef Id="cmp_System.Text.RegularExpressions.dll_1db26952" />
+      <ComponentRef Id="cmp_System.Threading.AccessControl.dll_8425e53a" />
+      <ComponentRef Id="cmp_System.Threading.Channels.dll_300b9d34" />
+      <ComponentRef Id="cmp_System.Threading.dll_2e00fd67" />
+      <ComponentRef Id="cmp_System.Threading.Overlapped.dll_03068c1e" />
+      <ComponentRef Id="cmp_System.Threading.RateLimiting.dll_6caa1d8d" />
+      <ComponentRef Id="cmp_System.Threading.Tasks.Dataflow.dll_85843705" />
+      <ComponentRef Id="cmp_System.Threading.Tasks.dll_2ba78ffa" />
+      <ComponentRef Id="cmp_System.Threading.Tasks.Extensions.dll_2722433c" />
+      <ComponentRef Id="cmp_System.Threading.Tasks.Parallel.dll_cce85942" />
+      <ComponentRef Id="cmp_System.Threading.Thread.dll_34a383a9" />
+      <ComponentRef Id="cmp_System.Threading.ThreadPool.dll_7cb6ad8f" />
+      <ComponentRef Id="cmp_System.Threading.Timer.dll_065d9181" />
+      <ComponentRef Id="cmp_System.Transactions.dll_6e6a039b" />
+      <ComponentRef Id="cmp_System.Transactions.Local.dll_8edc9a9f" />
+      <ComponentRef Id="cmp_System.ValueTuple.dll_064ac5b6" />
+      <ComponentRef Id="cmp_System.Web.dll_ac35a2df" />
+      <ComponentRef Id="cmp_System.Web.HttpUtility.dll_318b4a32" />
+      <ComponentRef Id="cmp_System.Windows.Controls.Ribbon.dll_94ecc279" />
+      <ComponentRef Id="cmp_System.Windows.dll_1f0cdf4c" />
+      <ComponentRef Id="cmp_System.Windows.Extensions.dll_ba47bc0d" />
+      <ComponentRef Id="cmp_System.Windows.Forms.Design.dll_051e5177" />
+      <ComponentRef Id="cmp_System.Windows.Forms.Design.Editors.dll_46fa4522" />
+      <ComponentRef Id="cmp_System.Windows.Forms.dll_696ffecc" />
+      <ComponentRef Id="cmp_System.Windows.Forms.Primitives.dll_64d765b5" />
+      <ComponentRef Id="cmp_System.Windows.Input.Manipulations.dll_b60e1d6e" />
+      <ComponentRef Id="cmp_System.Windows.Presentation.dll_059c24dc" />
+      <ComponentRef Id="cmp_System.Xaml.dll_36c17f7e" />
+      <ComponentRef Id="cmp_System.Xml.dll_f1c3e47c" />
+      <ComponentRef Id="cmp_System.Xml.Linq.dll_6f0e0d75" />
+      <ComponentRef Id="cmp_System.Xml.ReaderWriter.dll_17504da7" />
+      <ComponentRef Id="cmp_System.Xml.Serialization.dll_c6198a74" />
+      <ComponentRef Id="cmp_System.Xml.XDocument.dll_519bd371" />
+      <ComponentRef Id="cmp_System.Xml.XmlDocument.dll_97d2cf3a" />
+      <ComponentRef Id="cmp_System.Xml.XmlSerializer.dll_0d9a00a9" />
+      <ComponentRef Id="cmp_System.Xml.XPath.dll_cc2e50b1" />
+      <ComponentRef Id="cmp_System.Xml.XPath.XDocument.dll_2c6e07ed" />
+      <ComponentRef Id="cmp_UIAutomationClient.dll_976394cd" />
+      <ComponentRef Id="cmp_UIAutomationClientSideProviders.dll_760ac5eb" />
+      <ComponentRef Id="cmp_UIAutomationProvider.dll_3b3ab527" />
+      <ComponentRef Id="cmp_UIAutomationTypes.dll_e229e074" />
+      <ComponentRef Id="cmp_uninstall_service.ps1_e07353fd" />
+      <ComponentRef Id="cmp_unregister_ui_startup.ps1_3513ea2a" />
+      <ComponentRef Id="cmp_vcruntime140_cor3.dll_704e7014" />
+      <ComponentRef Id="cmp_web.config_7ae1d6da" />
+      <ComponentRef Id="cmp_WindowsBase.dll_848e3833" />
+      <ComponentRef Id="cmp_WindowsFormsIntegration.dll_3da9a5bc" />
+      <ComponentRef Id="cmp_WinRT.Runtime.dll_bd5a5c04" />
+      <ComponentRef Id="cmp_wpfgfx_cor3.dll_b5acbf26" />
+    </ComponentGroup>
+  </Fragment>
+</Wix>
+

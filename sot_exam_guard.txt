@@ -1,0 +1,137 @@
+Tên đề xuất: SOT Exam Guard 
+Loại ứng dụng: 
+● Windows app (không phải web app) 
+● Cụ thể gồm: 
+1. Windows Service (core bảo mật, policy, handshake) 
+2. Local Bridge API tại 127.0.0.1:17777 
+3. UI nhẹ/tray app để hiển thị trạng thái cho thí sinh/giám thị 
+ 
+Phạm vi 
+Agent là ứng dụng chạy trên máy thí sinh (Windows), cung cấp kiểm soát mức OS + local bridge 
+127.0.0.1:17777 để web frontend gọi. 
+Stack đề xuất để match dự án hiện tại 
+1. Ngôn ngữ: C# .NET 8 (Windows-first, dễ làm service, policy, code signing). 
+2. Runtime: ASP.NET Core Minimal API cho local bridge. 
+3. Tiến trình: 2 process 
+4. SOTExam.Agent.Service (Windows Service, quyền cao hơn). 
+5. SOTExam.Agent.UI (tray/kiosk UI, user-mode). 
+6. Local DB: SQLite (file local), mã hóa secrets bằng DPAPI (không dùng Postgres/Redis ở 
+client). 
+7. Network: gọi backend NestJS qua HTTPS. 
+8. Crypto: HMAC-SHA256 (nonce/signature), khóa giữ trong Windows Credential Manager + 
+DPAPI. 
+9. Logs local: Serilog + rolling file JSON. 
+Không nên dùng ở Agent 
+1. Không dùng Redis ở client. 
+2. Không hardcode shared secret trong frontend web. 
+3. Không lưu plain-text secret/password vào file config. 
+ 
+Chức năng bắt buộc (MVP production) 
+1. Agent Provisioning 
+2. Nhận agentId, agentKey/shared secret từ quy trình cài đặt. 
+3. Verify backend URL whitelist. 
+4. Lưu secret bằng DPAPI. 
+5. Local Bridge API (cho frontend gọi localhost) 
+6. POST /api/v1/handshake 
+7. Input: joinIntentToken, deviceId, backendBaseUrl. 
+8. Agent tạo nonce, signature, posture, trả về: 
+9. joinIntentToken, deviceId, nonce, signature, posture, agentKey. 
+10. Không trả secret gốc. 
+11. OS Posture Check trước khi vào thi 
+12. Single monitor (hoặc policy cho phép max N màn). 
+13. Phát hiện process blacklist (TeamViewer, AnyDesk, OBS, cheat tools, debugger). 
+14. Phát hiện VM/sandbox (nếu policy yêu cầu). 
+15. Kiểm tra quyền user không admin (nếu policy yêu cầu). 
+16. Kiểm tra agent service đang healthy. 
+17. Gắn posture vào handshake. 
+18. Exam Lockdown (OS-level) 
+19. Fullscreen bắt buộc. 
+20. Chặn tổ hợp phím policy: Alt+Tab, Win key, Ctrl+Esc, PrintScreen (best effort). 
+21. Chặn clipboard/file redirection theo policy. 
+22. Chặn mở app ngoài whitelist. 
+23. Khi vi phạm: gửi event backend ngay. 
+24. Session lifecycle 
+25. Pre-join: posture + handshake. 
+26. In-exam: heartbeat định kỳ. 
+27. Finish/abort: release lock, gửi final event. 
+28. Crash recovery: reboot lại service và restore state. 
+29. Heartbeat & Monitoring 
+30. 10-15s gửi POST /api/agent/heartbeat. 
+31. Payload gồm examSessionId, deviceId, posture delta, focus/fullscreen state. 
+32. Retry/backoff khi mất mạng. 
+33. Queue local khi offline, flush khi online. 
+ 
+Hợp đồng API chi tiết với backend hiện tại 
+1. POST /api/agent/join-intent (backend, JWT user) 
+2. Request: { examId, accessCode } 
+3. Response: { joinIntentToken, expiresAt, requireAgent } 
+4. POST /api/agent/handshake (backend) 
+5. Header: x-agent-key 
+6. Request: { joinIntentToken, deviceId, nonce, signature, posture } 
+7. Response: { examSessionId, infraType, connectionToken, wsPath, 
+monitoringToken, monitoringSessionId, ip, vmUsername, port } 
+8. POST /api/agent/heartbeat (backend) 
+9. Header: x-agent-key 
+10. Request: { examSessionId, deviceId, posture } 
+11. Response: { ok, serverTime } 
+12. POST /api/exams/:id/finish (backend, JWT user hoặc endpoint agent riêng) 
+13. Dùng để đóng phiên. 
+ 
+Yêu cầu bảo mật bắt buộc 
+1. Mọi request backend dùng HTTPS + certificate validation. 
+2. nonce one-time, TTL ngắn, chống replay. 
+3. Agent key rotate được (theo kỳ thi hoặc theo máy). 
+4. Clock skew handling ±60s. 
+5. Local API chỉ bind 127.0.0.1, chặn remote access. 
+6. CORS local bridge chỉ cho origin frontend hợp lệ. 
+7. Code signing cho binary agent. 
+8. Anti-tamper cơ bản: kiểm tra binary hash/service integrity. 
+9. Audit log: mọi hành động lock/unlock, lỗi, posture fail. 
+ 
+Thiết kế dữ liệu local (SQLite) 
+1. agent_config 
+2. id, backend_url, agent_id, encrypted_secret, created_at, updated_at. 
+3. exam_session_local 
+4. exam_session_id, exam_id, user_id, status, started_at, ended_at. 
+5. queued_events 
+6. id, event_type, payload_json, retry_count, next_retry_at, created_at. 
+7. policy_cache 
+8. policy_version, policy_json, fetched_at. 
+ 
+Policy engine tối thiểu 
+1. Cho phép backend push policy theo exam. 
+2. Rule hỗ trợ: 
+3. requireSingleMonitor 
+4. blockedProcesses[] 
+5. allowedProcesses[] 
+6. disableClipboard 
+7. disableHotkeys 
+8. heartbeatIntervalSec 
+9. violationAction (log|warn|terminate) 
+ 
+NFR (phi chức năng) 
+1. Start bridge < 2 giây. 
+2. Handshake end-to-end < 3 giây trong mạng nội bộ. 
+3. Heartbeat thất bại không làm crash phiên thi. 
+4. CPU agent < 5% trung bình, RAM < 200MB. 
+5. Hỗ trợ Windows 10/11. 
+6. Recovery sau reboot trong 30 giây. 
+ 
+Deliverables cho team dev Agent 
+1. Windows Service + Local Bridge API + Tray UI. 
+2. Installer MSI có silent install + auto-update. 
+3. Bộ tài liệu: 
+4. API contract. 
+5. Deployment guide. 
+6. Incident runbook. 
+7. Test suite: 
+8. Unit test crypto/policy. 
+9. Integration test handshake/heartbeat. 
+10. E2E test lock/unlock + reconnect. 
+ 
+Roadmap triển khai khuyến nghị 
+1. Sprint 1: Bridge API + handshake + secure secret storage. 
+2. Sprint 2: Posture checks + heartbeat + queue offline. 
+3. Sprint 3: Lockdown OS + policy engine. 
+4. Sprint 4: Hardening, code signing, QA lab, pilot. 
+ 

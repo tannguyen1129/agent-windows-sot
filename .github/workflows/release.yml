@@ -1,0 +1,81 @@
+name: release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version (optional)."
+        required: false
+        type: string
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Build release package
+        shell: powershell
+        run: |
+          $versionInput = "${{ github.event.inputs.version }}"
+          if ([string]::IsNullOrWhiteSpace($versionInput)) {
+            if ("${{ github.ref_type }}" -eq "tag") {
+              $versionInput = "${{ github.ref_name }}".TrimStart("v")
+            }
+          }
+          if ([string]::IsNullOrWhiteSpace($versionInput)) {
+            .\scripts\build-release.ps1 -Configuration Release -Runtime win-x64
+          } else {
+            .\scripts\build-release.ps1 -Configuration Release -Runtime win-x64 -Version $versionInput
+          }
+
+      - name: Build MSI
+        shell: powershell
+        run: |
+          $versionInput = "${{ github.event.inputs.version }}"
+          if ([string]::IsNullOrWhiteSpace($versionInput) -and "${{ github.ref_type }}" -eq "tag") {
+            $versionInput = "${{ github.ref_name }}".TrimStart("v")
+          }
+          if ([string]::IsNullOrWhiteSpace($versionInput)) {
+            $releaseDir = Get-ChildItem .\release -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+            .\scripts\build-msi.ps1 -BundleDir (Join-Path $releaseDir.FullName "bundle") -Version $releaseDir.Name
+          } else {
+            .\scripts\build-msi.ps1 -Version $versionInput -BundleDir ".\release\$versionInput\bundle"
+          }
+
+      - name: Build Setup EXE
+        shell: powershell
+        run: |
+          $versionInput = "${{ github.event.inputs.version }}"
+          if ([string]::IsNullOrWhiteSpace($versionInput) -and "${{ github.ref_type }}" -eq "tag") {
+            $versionInput = "${{ github.ref_name }}".TrimStart("v")
+          }
+          if ([string]::IsNullOrWhiteSpace($versionInput)) {
+            $releaseDir = Get-ChildItem .\release -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+            .\scripts\build-setup.ps1 -Version $releaseDir.Name
+          } else {
+            .\scripts\build-setup.ps1 -Version $versionInput
+          }
+
+      - name: Sign artifacts (optional)
+        shell: powershell
+        env:
+          CODE_SIGN_PFX_BASE64: ${{ secrets.CODE_SIGN_PFX_BASE64 }}
+          CODE_SIGN_PASSWORD: ${{ secrets.CODE_SIGN_PASSWORD }}
+        run: |
+          .\scripts\sign-artifacts.ps1 -TargetRoot ".\release"
+
+      - name: Upload release artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: sot-exam-agent-release
+          path: release/**

@@ -1,0 +1,54 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "mock-gateway", "mock-gateway", "{CB34895E-4077-19EC-8902-97A7920BD77E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MockGateway", "mock-gateway\MockGateway\MockGateway.csproj", "{D0D63E52-4D10-FD10-27A3-F6414601E764}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOTExam.Agent.Service", "src\SOTExam.Agent.Service\SOTExam.Agent.Service.csproj", "{92923F1C-7BC4-2824-9A7B-E35999EA317B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOTExam.Agent.UI", "src\SOTExam.Agent.UI\SOTExam.Agent.UI.csproj", "{75634957-0857-7F9A-0B60-92848C64BBCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOTExam.Agent.Service.Tests", "tests\SOTExam.Agent.Service.Tests\SOTExam.Agent.Service.Tests.csproj", "{D8A93831-C1FA-3550-8076-AF275192DFB8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0D63E52-4D10-FD10-27A3-F6414601E764}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0D63E52-4D10-FD10-27A3-F6414601E764}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0D63E52-4D10-FD10-27A3-F6414601E764}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0D63E52-4D10-FD10-27A3-F6414601E764}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92923F1C-7BC4-2824-9A7B-E35999EA317B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92923F1C-7BC4-2824-9A7B-E35999EA317B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92923F1C-7BC4-2824-9A7B-E35999EA317B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92923F1C-7BC4-2824-9A7B-E35999EA317B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75634957-0857-7F9A-0B60-92848C64BBCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75634957-0857-7F9A-0B60-92848C64BBCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75634957-0857-7F9A-0B60-92848C64BBCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75634957-0857-7F9A-0B60-92848C64BBCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8A93831-C1FA-3550-8076-AF275192DFB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8A93831-C1FA-3550-8076-AF275192DFB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8A93831-C1FA-3550-8076-AF275192DFB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8A93831-C1FA-3550-8076-AF275192DFB8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D0D63E52-4D10-FD10-27A3-F6414601E764} = {CB34895E-4077-19EC-8902-97A7920BD77E}
+		{92923F1C-7BC4-2824-9A7B-E35999EA317B} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{75634957-0857-7F9A-0B60-92848C64BBCE} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{D8A93831-C1FA-3550-8076-AF275192DFB8} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A09C801-88A3-4EEA-B5FE-C5825B1DE221}
+	EndGlobalSection
+EndGlobal

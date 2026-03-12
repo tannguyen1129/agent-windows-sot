@@ -1,0 +1,48 @@
+name: ci
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Restore service
+        run: dotnet restore .\src\SOTExam.Agent.Service\SOTExam.Agent.Service.csproj
+
+      - name: Build service
+        run: dotnet build .\src\SOTExam.Agent.Service\SOTExam.Agent.Service.csproj -c Release --no-restore
+
+      - name: Build UI
+        run: dotnet build .\src\SOTExam.Agent.UI\SOTExam.Agent.UI.csproj -c Release
+
+      - name: Run tests
+        run: dotnet test .\tests\SOTExam.Agent.Service.Tests\SOTExam.Agent.Service.Tests.csproj -c Release --collect:"XPlat Code Coverage"
+
+      - name: Run local E2E script
+        shell: powershell
+        run: .\scripts\test-e2e.ps1
+
+      - name: Publish service
+        run: dotnet publish .\src\SOTExam.Agent.Service\SOTExam.Agent.Service.csproj -c Release -o .\artifacts\service
+
+      - name: Publish UI
+        run: dotnet publish .\src\SOTExam.Agent.UI\SOTExam.Agent.UI.csproj -c Release -o .\artifacts\ui
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: sot-exam-agent-windows
+          path: |
+            artifacts/service/**
+            artifacts/ui/**

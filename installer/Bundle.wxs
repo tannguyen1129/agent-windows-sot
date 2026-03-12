@@ -1,0 +1,23 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:bal="http://wixtoolset.org/schemas/v4/wxs/bal">
+  <Bundle
+    Name="SOTGuard Setup"
+    Manufacturer="SOT"
+    Version="$(var.ProductVersion)"
+    UpgradeCode="{3D30DA0C-A8B7-4A29-A76A-B73D53E98C2C}"
+    Compressed="yes"
+    DisableModify="yes">
+    <BootstrapperApplication>
+      <bal:WixStandardBootstrapperApplication
+        Theme="hyperlinkLicense"
+        LicenseUrl="https://sotvdi.umtoj.edu.vn/" />
+    </BootstrapperApplication>
+
+    <Chain>
+      <MsiPackage
+        SourceFile="$(var.MsiPath)"
+        Compressed="yes"
+        Vital="yes" />
+    </Chain>
+  </Bundle>
+</Wix>

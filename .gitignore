@@ -1,0 +1,22 @@
+.certs/
+release/
+publish/
+artifacts/
+*.pfx
+*.snk
+
+# Build outputs
+**/bin/
+**/obj/
+TestResults/
+
+# Local tool/cache
+.dotnet-home/
+.vs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.user
+*.suo
+*.cache
